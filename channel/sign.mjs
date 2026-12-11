@@ -39,6 +39,8 @@ function validate(channel) {
         ["cuytv-plugin-resolver", "resolver"],
         ["cuytv-plugin-biblia-audio", "bibleAudio"],
         ["cuytv-plugin-radio-publica", "publicRadio"],
+        ["cuytv-plugin-vampi-tv", "vampiTv"],
+        ["cuytv-plugin-premium-tv", "premiumTv"],
         ["cuytv-plugin-tv-publica", "publicTelevision"],
         ["cuytv-plugin-documentales", "documentaries"],
         ["cuytv-plugin-audio-cultural", "cultureAudio"]
@@ -63,7 +65,7 @@ function validate(channel) {
             throw new Error("Licencias incompatibles: " + plugin.id);
         }
         if (plugin.catalogSha256 !== undefined &&
-            (!["bibleAudio", "publicRadio", "publicTelevision", "documentaries", "cultureAudio"].includes(plugin.kind) ||
+            (!["bibleAudio", "publicRadio", "publicTelevision", "vampiTv", "premiumTv", "documentaries", "cultureAudio"].includes(plugin.kind) ||
                 typeof plugin.catalogSha256 !== "string" || !/^[a-f0-9]{64}$/.test(plugin.catalogSha256))) {
             throw new Error("Huella de catálogo inválida: " + plugin.id);
         }
