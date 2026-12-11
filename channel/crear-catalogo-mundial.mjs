@@ -4,6 +4,7 @@ import {createHash} from "node:crypto";
 import {isIP} from "node:net";
 
 const [sources, channel] = process.argv.slice(2);
+if (fs.existsSync(path.join(channel,"android-community-v5.source.json"))) throw Error("Genera la propuesta en un directorio de preparación con el índice v4. El canal v5 ya existe.");
 const read = f => JSON.parse(fs.readFileSync(f, "utf8").replace(/^\uFEFF/, ""));
 const hash = bytes => createHash("sha256").update(bytes).digest("hex");
 const index = read(path.join(channel,"android-community-v4.source.json"));

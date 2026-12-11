@@ -65,3 +65,11 @@ Quedan pendientes las integraciones individuales de catálogos web, la agenda de
 ### Canal de Cuy TV 0.8.0
 
 Los índices oficiales android-v2 y comunitario android-community-v4 conservan los canales de versiones anteriores. El tipo liveCatalog admite proveedores nuevos con un catálogo HTTPS HLS, huella SHA-256 y un índice firmado. Xuper TV incluye una selección de IPTV-SV. Canales de Colombia incluye una selección de IPTV-org. El catálogo completo de películas, series y autenticación de Xuper requiere otros adaptadores.
+
+## Radio y TV por país
+
+El índice android-community-v5 distribuye paquetes por país de hasta 450 señales cada uno. Se consultaron IPTV-org (canales y streams) y la API de Radio Browser (hasta 500 emisoras por país, ordenadas por popularidad). La selección incluye URLs HTTPS de TV HLS y emisoras con una comprobación positiva en el directorio. Un resultado del directorio no garantiza disponibilidad en cada región.
+
+El generador crear-catalogo-mundial.mjs recibe un directorio de fuentes y un directorio de preparación que contiene android-community-v4.source.json. Para publicar una revisión se asignan versiones nuevas a los paquetes modificados, se incrementa revision y se firma con sign.mjs. Los ficheros de versiones ya distribuidas son inmutables.
+
+[Datos IPTV-org](https://github.com/iptv-org/api) · [API Radio Browser](https://api.radio-browser.info/) · [VerPelis](https://github.com/thevidarthe/cuytv-plugin-verpelis)
