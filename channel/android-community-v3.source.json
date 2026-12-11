@@ -1,6 +1,6 @@
 {
   "apiVersion": 35,
-  "revision": 1,
+  "revision": 2,
   "plugins": [
     {
       "id": "cuytv-plugin-biblia-audio",
@@ -83,24 +83,24 @@
       "kind": "vampiTv",
       "name": "Vampi TV",
       "description": "Canales de la lista Argentina de Vampi TV.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "aliases": [
         "Xuper",
         "Vampi TV"
       ],
-      "catalogSha256": "370ead8f9af6f12894d5c3dff2752c8a0f2598757cff750af85929f5e35a6865"
+      "catalogSha256": "31959b9f0581f3e0274e44b9ba31813972a621e966adf13affa0fc60a514b7a6"
     },
     {
       "id": "cuytv-plugin-premium-tv",
       "kind": "premiumTv",
       "name": "Premium TV",
       "description": "Canales de la lista IPTV-SV de Premium TV.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "aliases": [
         "Xuper",
         "Premium TV"
       ],
-      "catalogSha256": "4684fdcaa3b70110e2910b49dc8b80a4d3308bb636fd9b37973fc6846e8adefe"
+      "catalogSha256": "c937079e7d8f5b66de8fbeadfb652e9f388f9cc5f670cdefd4d7f612a27770d8"
     }
   ]
 }
