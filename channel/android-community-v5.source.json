@@ -1,6 +1,6 @@
 {
   "apiVersion": 35,
-  "revision": 1,
+  "revision": 2,
   "plugins": [
     {
       "id": "cuytv-plugin-biblia-audio",
@@ -131,12 +131,12 @@
       "kind": "verpelis",
       "name": "VerPelis",
       "description": "Películas del catálogo de Xuper. Elige un título y un servidor para reproducirlo con el resolver.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "aliases": [
         "Xuper",
         "Películas"
       ],
-      "catalogSha256": "f83c52b091a51e7f4e30ea62c4294cdd2b2904308ab680b196b32a7f6034e8ee"
+      "catalogSha256": "ef2e0e9112baaba14634f7279af6ddcd112b28b8ec69b9a32b28459223963d88"
     },
     {
       "id": "cuytv-plugin-mundo-af",
