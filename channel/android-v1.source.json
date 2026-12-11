@@ -1,13 +1,21 @@
 {
   "apiVersion": 35,
-  "revision": 1,
+  "revision": 2,
   "plugins": [
     {
       "id": "cuytv-plugin-archive",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "archiveVideo",
       "name": "Archivo de video",
-      "description": "Importa un catálogo de videos autorizados alojados en Internet Archive."
+      "description": "Importa videos autorizados de Internet Archive, incluidos registros con licencia CC BY-SA 3.0.",
+      "licenses": [
+        "CC0-1.0",
+        "PDM-1.0",
+        "CC-BY-4.0",
+        "CC-BY-SA-4.0",
+        "CC-BY-3.0",
+        "CC-BY-SA-3.0"
+      ]
     },
     {
       "id": "cuytv-plugin-archive-audio",

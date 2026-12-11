@@ -44,12 +44,18 @@ function validate(channel) {
     }
 
     const ids = new Set();
+    const allowedLicenses = new Set(["CC0-1.0", "PDM-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-3.0", "CC-BY-SA-3.0"]);
     for (const plugin of channel.plugins) {
         if (!allowed.has(plugin.id) || plugin.kind !== allowed.get(plugin.id) || ids.has(plugin.id) ||
             !/^(0|[1-9]\d{0,8})(\.(0|[1-9]\d{0,8})){2}$/.test(plugin.version) ||
             !plugin.name || typeof plugin.name !== "string" || plugin.name.length > 80 ||
             !plugin.description || typeof plugin.description !== "string" || plugin.description.length > 300) {
             throw new Error("Plugin inválido: " + plugin.id);
+        }
+        if (plugin.licenses !== undefined &&
+            (!["archiveVideo", "archiveAudio"].includes(plugin.kind) || !Array.isArray(plugin.licenses) ||
+            plugin.licenses.length === 0 || plugin.licenses.some(license => !allowedLicenses.has(license)))) {
+            throw new Error("Licencias incompatibles: " + plugin.id);
         }
         ids.add(plugin.id);
     }
