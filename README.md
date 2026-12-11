@@ -34,3 +34,14 @@ node channel/sign.mjs verify channel/android-v1.json /ruta/android-channel-key.d
 ```
 
 La app conserva la versión instalada y muestra **Actualizar** cuando el índice anuncia una superior. Las actualizaciones conservan los catálogos importados. El código de nuevos tipos de extensión se distribuye mediante una actualización de la app.
+
+## Funciones de Cuy TV 0.3.0
+
+| Función de referencia | Adaptador de Cuy TV |
+| --- | --- |
+| TV por listas M3U y grupos | Mi servidor importa JSON y listas M3U, y permite buscar y filtrar canales en **En vivo**. |
+| Radio en directo | Mi servidor identifica emisoras M3U por sus metadatos y las muestra en el filtro **Radio**. |
+| Resolución de medios | Enlaces directos reproduce HTTPS con HLS, DASH, MP4, WebM y audio. |
+| Catálogos por tipo y búsqueda | Archivo de audio y Archivo de video aceptan catálogos curados de Internet Archive. Sus proveedores buscan por título y género con o sin tildes. |
+
+Quedan pendientes las integraciones individuales de catálogos web, la agenda deportiva, las guías EPG, Xtream, los puentes Stremio, los podcasts por proveedor y el lector de libros.
