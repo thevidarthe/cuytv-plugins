@@ -3,6 +3,7 @@
 *.pem
 *.key
 *.der
+!/channel/android-channel-key.der
 *.jks
 catalog.local.json
 node_modules/

@@ -36,7 +36,9 @@ function validate(channel) {
         ["cuytv-plugin-archive", "archiveVideo"],
         ["cuytv-plugin-archive-audio", "archiveAudio"],
         ["cuytv-plugin-own-server", "ownServer"],
-        ["cuytv-plugin-resolver", "resolver"]
+        ["cuytv-plugin-resolver", "resolver"],
+        ["cuytv-plugin-biblia-audio", "bibleAudio"],
+        ["cuytv-plugin-radio-publica", "publicRadio"]
     ]);
     if (channel.apiVersion !== 35 || !Number.isSafeInteger(channel.revision) || channel.revision < 1 ||
         !Array.isArray(channel.plugins) || channel.plugins.length === 0 || channel.plugins.length > allowed.size) {
@@ -53,7 +55,7 @@ function validate(channel) {
             throw new Error("Plugin inválido: " + plugin.id);
         }
         if (plugin.licenses !== undefined &&
-            (!["archiveVideo", "archiveAudio"].includes(plugin.kind) || !Array.isArray(plugin.licenses) ||
+            (!["archiveVideo", "archiveAudio", "bibleAudio"].includes(plugin.kind) || !Array.isArray(plugin.licenses) ||
             plugin.licenses.length === 0 || plugin.licenses.some(license => !allowedLicenses.has(license)))) {
             throw new Error("Licencias incompatibles: " + plugin.id);
         }

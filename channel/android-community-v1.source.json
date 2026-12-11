@@ -1,0 +1,21 @@
+{
+  "apiVersion": 35,
+  "revision": 1,
+  "plugins": [
+    {
+      "id": "cuytv-plugin-biblia-audio",
+      "version": "0.1.0",
+      "kind": "bibleAudio",
+      "name": "Biblia en audio",
+      "description": "Génesis completo en español, leído por Elsa Gallo. Adaptación de la propuesta de Xuper con grabaciones de LibriVox.",
+      "licenses": ["PDM-1.0"]
+    },
+    {
+      "id": "cuytv-plugin-radio-publica",
+      "version": "0.1.0",
+      "kind": "publicRadio",
+      "name": "Radio pública de Colombia",
+      "description": "Radio Nacional de Colombia y Radiónica en vivo. Inspirado en el directorio de radios de Xuper, con señales oficiales de RTVC."
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "apiVersion": 35,
-  "revision": 2,
+  "revision": 3,
   "plugins": [
     {
       "id": "cuytv-plugin-archive",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "kind": "archiveVideo",
       "name": "Archivo de video",
       "description": "Importa videos autorizados de Internet Archive, incluidos registros con licencia CC BY-SA 3.0.",
@@ -19,24 +19,24 @@
     },
     {
       "id": "cuytv-plugin-archive-audio",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "archiveAudio",
       "name": "Archivo de audio",
       "description": "Importa grabaciones con crédito y licencia compatibles."
     },
     {
       "id": "cuytv-plugin-own-server",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "kind": "ownServer",
       "name": "Mi servidor",
-      "description": "Conecta una biblioteca de audio o video mediante un catálogo HTTPS."
+      "description": "Importa catálogos JSON y listas M3U de TV y radio, desde HTTPS o un archivo local."
     },
     {
       "id": "cuytv-plugin-resolver",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "kind": "resolver",
       "name": "Enlaces directos",
-      "description": "Abre enlaces HTTPS directos de audio y video en el reproductor."
+      "description": "Abre enlaces HTTPS directos de audio y video, incluidos HLS y DASH."
     }
   ]
 }
