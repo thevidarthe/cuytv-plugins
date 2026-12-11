@@ -1,6 +1,6 @@
 {
   "apiVersion": 35,
-  "revision": 1,
+  "revision": 2,
   "plugins": [
     {
       "id": "cuytv-plugin-biblia-audio",
@@ -111,8 +111,8 @@
         "IPTV-SV"
       ],
       "kind": "liveCatalog",
-      "version": "0.1.0",
-      "catalogSha256": "e6f17d9e0985d922b2e9ac7f2ad9efc34c2dc904f4b4c945e64ba8840018eab1"
+      "version": "0.1.1",
+      "catalogSha256": "ef587d17497ac2c7a7202e0f40438b20c95ac9de62dc4714baff23c15df284dc"
     },
     {
       "id": "cuytv-plugin-colombia",
