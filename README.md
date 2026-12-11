@@ -12,6 +12,9 @@ Cuy TV usa un contrato API 35 para sus extensiones. Este repositorio contiene el
 | [cuytv-plugin-resolver](https://github.com/thevidarthe/cuytv-plugin-resolver) | Resolución de enlaces directos autorizados |
 | [cuytv-plugin-biblia-audio](https://github.com/thevidarthe/cuytv-plugin-biblia-audio) | Génesis en español grabado por LibriVox |
 | [cuytv-plugin-radio-publica](https://github.com/thevidarthe/cuytv-plugin-radio-publica) | Radio Nacional y Radiónica en vivo |
+| [cuytv-plugin-tv-publica](https://github.com/thevidarthe/cuytv-plugin-tv-publica) | Señal Colombia y Canal Institucional |
+| [cuytv-plugin-documentales](https://github.com/thevidarthe/cuytv-plugin-documentales) | Documentales de dominio público |
+| [cuytv-plugin-audio-cultural](https://github.com/thevidarthe/cuytv-plugin-audio-cultural) | Cuentos de la selva en audio |
 
 ## Probar un plugin
 
@@ -27,7 +30,9 @@ Cada proveedor se versiona en su propio repositorio y declara API 35 en `cuy-plu
 
 ## Canal Android
 
-Desde **Plugins → Instalados**, Cuy TV consulta el canal oficial `channel/android-v1.json`. Cuy TV 0.5.1 también consulta `channel/android-community-v1.json` para la pestaña **Comunidad**. Cada canal tiene su propia revisión y usa la clave pública `channel/android-channel-key.der`. La aplicación activa las funciones incluidas en su binario y guarda la instalación en el dispositivo.
+Desde **Plugins → Instalados**, Cuy TV consulta el canal oficial `channel/android-v1.json`. Cuy TV 0.6 consulta `channel/android-community-v2.json` para **Comunidad**. El canal `android-community-v1.json` sigue disponible para 0.5.1. Cada canal tiene su propia revisión y usa la clave pública `channel/android-channel-key.der`.
+
+Las fichas de Comunidad v2 añaden alias de búsqueda y la huella `catalogSha256`. Para publicar contenido, crea `channel/catalogs/<id>/<version>.json`, registra su SHA-256 en la ficha, incrementa la versión y la revisión del canal y vuelve a firmar. Android conserva el plugin previo si falla la validación o la descarga. El código del reproductor y los tipos de fuentes se distribuyen con la app.
 
 Para publicar un cambio del canal, actualiza `channel/android-v1.source.json`, incrementa `revision` y modifica la versión de los plugins que cambien. Firma con la clave del canal conservada fuera del repositorio:
 
@@ -35,6 +40,7 @@ Para publicar un cambio del canal, actualiza `channel/android-v1.source.json`, i
 node channel/sign.mjs sign channel/android-v1.source.json /ruta/privada/android-channel.pem channel/android-v1.json
 node channel/sign.mjs verify channel/android-v1.json channel/android-channel-key.der
 node channel/sign.mjs verify channel/android-community-v1.json channel/android-channel-key.der
+node channel/sign.mjs verify channel/android-community-v2.json channel/android-channel-key.der
 ```
 
 La app conserva la versión instalada y muestra **Actualizar** cuando el índice anuncia una superior. Las actualizaciones conservan los catálogos importados. El código de nuevos tipos de extensión se distribuye mediante una actualización de la app.
@@ -49,3 +55,9 @@ La app conserva la versión instalada y muestra **Actualizar** cuando el índice
 | Catálogos por tipo y búsqueda | Archivo de audio y Archivo de video aceptan catálogos curados de Internet Archive. Sus proveedores buscan por título y género con o sin tildes. |
 
 Quedan pendientes las integraciones individuales de catálogos web, la agenda deportiva, las guías EPG, Xtream, los puentes Stremio, los podcasts por proveedor y el lector de libros.
+
+| Función revisada | Adaptación disponible en Comunidad |
+| --- | --- |
+| Listas de TV de Premium TV y Vampi TV | Televisión pública reproduce las dos señales oficiales de RTVC. Mi servidor admite listas propias. |
+| Documentales bajo demanda | Documentales de archivo usa obras identificadas como dominio público. |
+| Audio por capítulos | Audio cultural organiza ocho cuentos de LibriVox. |
