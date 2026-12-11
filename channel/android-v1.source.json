@@ -1,0 +1,34 @@
+{
+  "apiVersion": 35,
+  "revision": 1,
+  "plugins": [
+    {
+      "id": "cuytv-plugin-archive",
+      "version": "0.1.0",
+      "kind": "archiveVideo",
+      "name": "Archivo de video",
+      "description": "Importa un catálogo de videos autorizados alojados en Internet Archive."
+    },
+    {
+      "id": "cuytv-plugin-archive-audio",
+      "version": "0.1.0",
+      "kind": "archiveAudio",
+      "name": "Archivo de audio",
+      "description": "Importa grabaciones con crédito y licencia compatibles."
+    },
+    {
+      "id": "cuytv-plugin-own-server",
+      "version": "0.1.0",
+      "kind": "ownServer",
+      "name": "Mi servidor",
+      "description": "Conecta una biblioteca de audio o video mediante un catálogo HTTPS."
+    },
+    {
+      "id": "cuytv-plugin-resolver",
+      "version": "0.1.0",
+      "kind": "resolver",
+      "name": "Enlaces directos",
+      "description": "Abre enlaces HTTPS directos de audio y video en el reproductor."
+    }
+  ]
+}
