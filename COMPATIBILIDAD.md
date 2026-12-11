@@ -35,7 +35,7 @@ Inventario del 11 de diciembre de 2026. Las capacidades y la versión de API pro
 | [kino-plugin-hdfull](https://github.com/xuper-plugin/kino-plugin-hdfull) | 30 | home, browse, search, resolve, episodes, catalog, screen, schedule, storageLarge | Pendiente de adaptación |
 | [kino-plugin-hentaimama](https://github.com/xuper-plugin/kino-plugin-hentaimama) | 9 | search, home, browse, episodes, resolve, download | Pendiente de adaptación |
 | [kino-plugin-kingred](https://github.com/xuper-plugin/kino-plugin-kingred) | 30 | search, home, browse, resolve, episodes, screen | Pendiente de adaptación |
-| [kino-plugin-kino-resolver](https://github.com/xuper-plugin/kino-plugin-kino-resolver) | 20 | resolve, search, screen | Pendiente de adaptación |
+| [kino-plugin-kino-resolver](https://github.com/xuper-plugin/kino-plugin-kino-resolver) | 20 | resolve, search, screen | Resolver parcial en Cuy TV 0.8.0, medios directos y HTML5, apertura visible de otros reproductores |
 | [kino-plugin-kisskh](https://github.com/xuper-plugin/kino-plugin-kisskh) | 25 | search, home, browse, episodes, resolve, scopedSearch, download, screen | Pendiente de adaptación |
 | [kino-plugin-lacartoons](https://github.com/xuper-plugin/kino-plugin-lacartoons) | 30 | search, home, browse, episodes, resolve, download, screen | Pendiente de adaptación |
 | [kino-plugin-latanime](https://github.com/xuper-plugin/kino-plugin-latanime) | 30 | search, home, browse, episodes, resolve, screen | Pendiente de adaptación |
@@ -73,7 +73,7 @@ Inventario del 11 de diciembre de 2026. Las capacidades y la versión de API pro
 | [kino-plugin-verpelis](https://github.com/xuper-plugin/kino-plugin-verpelis) | 30 | search, home, browse, resolve, screen | Pendiente de adaptación |
 | [kino-plugin-viki](https://github.com/xuper-plugin/kino-plugin-viki) | 8 | search, home, browse, episodes, resolve, drm | Pendiente de adaptación |
 | [kino-plugin-watcho](https://github.com/xuper-plugin/kino-plugin-watcho) | 9 | search, home, browse, episodes, resolve, scopedSearch | Pendiente de adaptación |
-| [kino-plugin-xuper](https://github.com/xuper-plugin/kino-plugin-xuper) | 30 | identity, screen, home, search, episodes, resolve, download, drm, channels, browse, migrate, storageLarge, notifications, schedule | Pendiente de adaptación |
+| [kino-plugin-xuper](https://github.com/xuper-plugin/kino-plugin-xuper) | 30 | identity, screen, home, search, episodes, resolve, download, drm, channels, browse, migrate, storageLarge, notifications, schedule | Selección de TV en vivo disponible en cuytv-plugin-xuper |
 | [kino-plugin-zapptv](https://github.com/xuper-plugin/kino-plugin-zapptv) | 6 | search, home, browse, episodes, resolve | Pendiente de adaptación |
 | [kino-plugin-zeno](https://github.com/xuper-plugin/kino-plugin-zeno) | 13 | search, home, browse, episodes, resolve, channels | Pendiente de adaptación |
 | [maraton](https://github.com/xuper-plugin/maraton) | 30 | search, scopedSearch, home, browse, episodes, resolve, meta, download, screen | Pendiente de adaptación |

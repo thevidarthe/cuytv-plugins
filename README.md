@@ -61,3 +61,7 @@ Quedan pendientes las integraciones individuales de catálogos web, la agenda de
 | Listas de TV de Premium TV y Vampi TV | Televisión pública reproduce las dos señales oficiales de RTVC. Mi servidor admite listas propias. |
 | Documentales bajo demanda | Documentales de archivo usa obras identificadas como dominio público. |
 | Audio por capítulos | Audio cultural organiza ocho cuentos de LibriVox. |
+
+### Canal de Cuy TV 0.8.0
+
+Los índices oficiales android-v2 y comunitario android-community-v4 conservan los canales de versiones anteriores. El tipo liveCatalog admite proveedores nuevos con un catálogo HTTPS HLS, huella SHA-256 y un índice firmado. Xuper TV incluye una selección de IPTV-SV. Canales de Colombia incluye una selección de IPTV-org. El catálogo completo de películas, series y autenticación de Xuper requiere otros adaptadores.

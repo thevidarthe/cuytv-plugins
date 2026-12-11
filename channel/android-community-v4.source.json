@@ -1,0 +1,130 @@
+{
+  "apiVersion": 35,
+  "revision": 1,
+  "plugins": [
+    {
+      "id": "cuytv-plugin-biblia-audio",
+      "version": "0.1.1",
+      "kind": "bibleAudio",
+      "name": "Biblia en audio",
+      "description": "Génesis completo en español, leído por Elsa Gallo. Adaptación de la propuesta de Xuper con grabaciones de LibriVox.",
+      "licenses": [
+        "PDM-1.0"
+      ],
+      "aliases": [
+        "Reina Valera",
+        "Génesis",
+        "Xuper"
+      ],
+      "catalogSha256": "133d0e5f918f895b0edd555f80fbadf0832b5625945cf4d5cdccafafa13c2e85"
+    },
+    {
+      "id": "cuytv-plugin-radio-publica",
+      "version": "0.1.0",
+      "kind": "publicRadio",
+      "name": "Radio pública de Colombia",
+      "description": "Radio Nacional de Colombia y Radiónica en vivo. Inspirado en el directorio de radios de Xuper, con señales oficiales de RTVC.",
+      "aliases": [
+        "emisoras",
+        "Onlineradiobox",
+        "RTVC",
+        "Xuper"
+      ],
+      "catalogSha256": "7bb5dc423daf07012b7bde50a565c98dc84b8b6ff7c636ef15f173207ce5ea24"
+    },
+    {
+      "id": "cuytv-plugin-tv-publica",
+      "kind": "publicTelevision",
+      "name": "Televisión pública",
+      "description": "Señal Colombia y Canal Institucional en vivo desde RTVC.",
+      "version": "0.1.0",
+      "aliases": [
+        "RTVC",
+        "Señal Colombia",
+        "Canal Institucional"
+      ],
+      "catalogSha256": "2e02a0c5306acbf2de6cabdb62b3c57c1e8d99b01b9fc7823ef9d3adc4d4f54d"
+    },
+    {
+      "id": "cuytv-plugin-documentales",
+      "kind": "documentaries",
+      "name": "Documentales de archivo",
+      "description": "Cine documental preservado y publicado en dominio público.",
+      "version": "0.1.0",
+      "aliases": [
+        "área documental",
+        "historia",
+        "documentales"
+      ],
+      "licenses": [
+        "PDM-1.0"
+      ],
+      "catalogSha256": "4b3bee0fe6808382bb2bf3af94dfb6f3cff87e61dd0e675545cbe23289a00af0"
+    },
+    {
+      "id": "cuytv-plugin-audio-cultural",
+      "kind": "cultureAudio",
+      "name": "Audio cultural",
+      "description": "Cuentos de la selva de Horacio Quiroga narrados en español por LibriVox.",
+      "version": "0.1.0",
+      "aliases": [
+        "Zeno",
+        "Quiroga",
+        "audiolibros",
+        "cuentos"
+      ],
+      "licenses": [
+        "PDM-1.0"
+      ],
+      "catalogSha256": "ed91ecfc351901c384c2076ed6abfb203490efb42d2863a6f1e49f81d6ffbd0f"
+    },
+    {
+      "id": "cuytv-plugin-vampi-tv",
+      "kind": "vampiTv",
+      "name": "Vampi TV",
+      "description": "Canales de la lista Argentina de Vampi TV.",
+      "version": "0.1.1",
+      "aliases": [
+        "Xuper",
+        "Vampi TV"
+      ],
+      "catalogSha256": "31959b9f0581f3e0274e44b9ba31813972a621e966adf13affa0fc60a514b7a6"
+    },
+    {
+      "id": "cuytv-plugin-premium-tv",
+      "kind": "premiumTv",
+      "name": "Premium TV",
+      "description": "Canales de la lista IPTV-SV de Premium TV.",
+      "version": "0.1.1",
+      "aliases": [
+        "Xuper",
+        "Premium TV"
+      ],
+      "catalogSha256": "c937079e7d8f5b66de8fbeadfb652e9f388f9cc5f670cdefd4d7f612a27770d8"
+    },
+    {
+      "id": "cuytv-plugin-xuper",
+      "name": "Xuper TV",
+      "description": "Selección de televisión en vivo de la lista IPTV-SV que utiliza Xuper.",
+      "aliases": [
+        "Xuper",
+        "IPTV-SV"
+      ],
+      "kind": "liveCatalog",
+      "version": "0.1.0",
+      "catalogSha256": "e6f17d9e0985d922b2e9ac7f2ad9efc34c2dc904f4b4c945e64ba8840018eab1"
+    },
+    {
+      "id": "cuytv-plugin-colombia",
+      "name": "Canales de Colombia",
+      "description": "Señales colombianas del directorio público de IPTV-org.",
+      "aliases": [
+        "IPTV-org",
+        "Colombia"
+      ],
+      "kind": "liveCatalog",
+      "version": "0.1.0",
+      "catalogSha256": "7378df0820552d52dec90348181d3ef2156b15a751e69ff102e93c544641ba32"
+    }
+  ]
+}

@@ -46,14 +46,15 @@ function validate(channel) {
         ["cuytv-plugin-audio-cultural", "cultureAudio"]
     ]);
     if (channel.apiVersion !== 35 || !Number.isSafeInteger(channel.revision) || channel.revision < 1 ||
-        !Array.isArray(channel.plugins) || channel.plugins.length === 0 || channel.plugins.length > allowed.size) {
+        !Array.isArray(channel.plugins) || channel.plugins.length === 0 || channel.plugins.length > 128) {
         throw new Error("Índice inválido");
     }
 
     const ids = new Set();
     const allowedLicenses = new Set(["CC0-1.0", "PDM-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "CC-BY-3.0", "CC-BY-SA-3.0"]);
     for (const plugin of channel.plugins) {
-        if (!allowed.has(plugin.id) || plugin.kind !== allowed.get(plugin.id) || ids.has(plugin.id) ||
+        const liveCatalog = plugin.kind === "liveCatalog" && /^cuytv-plugin-[a-z0-9-]{1,48}$/.test(plugin.id) && !allowed.has(plugin.id) && !!plugin.catalogSha256;
+        if ((!liveCatalog && (!allowed.has(plugin.id) || plugin.kind !== allowed.get(plugin.id))) || ids.has(plugin.id) ||
             !/^(0|[1-9]\d{0,8})(\.(0|[1-9]\d{0,8})){2}$/.test(plugin.version) ||
             !plugin.name || typeof plugin.name !== "string" || plugin.name.length > 80 ||
             !plugin.description || typeof plugin.description !== "string" || plugin.description.length > 300) {
@@ -65,7 +66,7 @@ function validate(channel) {
             throw new Error("Licencias incompatibles: " + plugin.id);
         }
         if (plugin.catalogSha256 !== undefined &&
-            (!["bibleAudio", "publicRadio", "publicTelevision", "vampiTv", "premiumTv", "documentaries", "cultureAudio"].includes(plugin.kind) ||
+            (!["liveCatalog", "bibleAudio", "publicRadio", "publicTelevision", "vampiTv", "premiumTv", "documentaries", "cultureAudio"].includes(plugin.kind) ||
                 typeof plugin.catalogSha256 !== "string" || !/^[a-f0-9]{64}$/.test(plugin.catalogSha256))) {
             throw new Error("Huella de catálogo inválida: " + plugin.id);
         }
