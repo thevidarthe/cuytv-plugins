@@ -1,0 +1,3824 @@
+{
+  "apiVersion": 35,
+  "revision": 1,
+  "plugins": [
+    {
+      "id": "cuytv-plugin-biblia-audio",
+      "version": "0.1.1",
+      "kind": "bibleAudio",
+      "name": "Biblia en audio",
+      "description": "Génesis completo en español, leído por Elsa Gallo. Adaptación de la propuesta de Xuper con grabaciones de LibriVox.",
+      "licenses": [
+        "PDM-1.0"
+      ],
+      "aliases": [
+        "Reina Valera",
+        "Génesis",
+        "Xuper"
+      ],
+      "catalogSha256": "133d0e5f918f895b0edd555f80fbadf0832b5625945cf4d5cdccafafa13c2e85"
+    },
+    {
+      "id": "cuytv-plugin-radio-publica",
+      "version": "0.1.0",
+      "kind": "publicRadio",
+      "name": "Radio pública de Colombia",
+      "description": "Radio Nacional de Colombia y Radiónica en vivo. Inspirado en el directorio de radios de Xuper, con señales oficiales de RTVC.",
+      "aliases": [
+        "emisoras",
+        "Onlineradiobox",
+        "RTVC",
+        "Xuper"
+      ],
+      "catalogSha256": "7bb5dc423daf07012b7bde50a565c98dc84b8b6ff7c636ef15f173207ce5ea24"
+    },
+    {
+      "id": "cuytv-plugin-tv-publica",
+      "kind": "publicTelevision",
+      "name": "Televisión pública",
+      "description": "Señal Colombia y Canal Institucional en vivo desde RTVC.",
+      "version": "0.1.0",
+      "aliases": [
+        "RTVC",
+        "Señal Colombia",
+        "Canal Institucional"
+      ],
+      "catalogSha256": "2e02a0c5306acbf2de6cabdb62b3c57c1e8d99b01b9fc7823ef9d3adc4d4f54d"
+    },
+    {
+      "id": "cuytv-plugin-documentales",
+      "kind": "documentaries",
+      "name": "Documentales de archivo",
+      "description": "Cine documental preservado y publicado en dominio público.",
+      "version": "0.1.0",
+      "aliases": [
+        "área documental",
+        "historia",
+        "documentales"
+      ],
+      "licenses": [
+        "PDM-1.0"
+      ],
+      "catalogSha256": "4b3bee0fe6808382bb2bf3af94dfb6f3cff87e61dd0e675545cbe23289a00af0"
+    },
+    {
+      "id": "cuytv-plugin-audio-cultural",
+      "kind": "cultureAudio",
+      "name": "Audio cultural",
+      "description": "Cuentos de la selva de Horacio Quiroga narrados en español por LibriVox.",
+      "version": "0.1.0",
+      "aliases": [
+        "Zeno",
+        "Quiroga",
+        "audiolibros",
+        "cuentos"
+      ],
+      "licenses": [
+        "PDM-1.0"
+      ],
+      "catalogSha256": "ed91ecfc351901c384c2076ed6abfb203490efb42d2863a6f1e49f81d6ffbd0f"
+    },
+    {
+      "id": "cuytv-plugin-vampi-tv",
+      "kind": "vampiTv",
+      "name": "Vampi TV",
+      "description": "Canales de la lista Argentina de Vampi TV.",
+      "version": "0.1.1",
+      "aliases": [
+        "Xuper",
+        "Vampi TV"
+      ],
+      "catalogSha256": "31959b9f0581f3e0274e44b9ba31813972a621e966adf13affa0fc60a514b7a6"
+    },
+    {
+      "id": "cuytv-plugin-premium-tv",
+      "kind": "premiumTv",
+      "name": "Premium TV",
+      "description": "Canales de la lista IPTV-SV de Premium TV.",
+      "version": "0.1.1",
+      "aliases": [
+        "Xuper",
+        "Premium TV"
+      ],
+      "catalogSha256": "c937079e7d8f5b66de8fbeadfb652e9f388f9cc5f670cdefd4d7f612a27770d8"
+    },
+    {
+      "id": "cuytv-plugin-xuper",
+      "name": "Xuper TV",
+      "description": "Selección de televisión en vivo de la lista IPTV-SV que utiliza Xuper.",
+      "aliases": [
+        "Xuper",
+        "IPTV-SV"
+      ],
+      "kind": "liveCatalog",
+      "version": "0.1.1",
+      "catalogSha256": "ef587d17497ac2c7a7202e0f40438b20c95ac9de62dc4714baff23c15df284dc"
+    },
+    {
+      "id": "cuytv-plugin-colombia",
+      "name": "Canales de Colombia",
+      "description": "Señales colombianas del directorio público de IPTV-org.",
+      "aliases": [
+        "IPTV-org",
+        "Colombia"
+      ],
+      "kind": "liveCatalog",
+      "version": "0.1.0",
+      "catalogSha256": "7378df0820552d52dec90348181d3ef2156b15a751e69ff102e93c544641ba32"
+    },
+    {
+      "id": "cuytv-plugin-verpelis",
+      "kind": "verpelis",
+      "name": "VerPelis",
+      "description": "Películas del catálogo de Xuper. Elige un título y un servidor para reproducirlo con el resolver.",
+      "version": "0.1.0",
+      "aliases": [
+        "Xuper",
+        "Películas"
+      ],
+      "catalogSha256": "f83c52b091a51e7f4e30ea62c4294cdd2b2904308ab680b196b32a7f6034e8ee"
+    },
+    {
+      "id": "cuytv-plugin-mundo-af",
+      "kind": "worldBroadcast",
+      "name": "Afganistán",
+      "version": "0.1.0",
+      "aliases": [
+        "AF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 50 emisoras de Afganistán.",
+      "catalogSha256": "e8a0caf95cfc412f46baed8fa8aea7bcd41178910820853b4d224e4164faa77b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-al",
+      "kind": "worldBroadcast",
+      "name": "Albania",
+      "version": "0.1.0",
+      "aliases": [
+        "AL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "18 señales de TV y 85 emisoras de Albania.",
+      "catalogSha256": "f5a14c5f19ea7d399b9534cab832c06bd1ecf191c7442576cd0365b80e0f237b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-de",
+      "kind": "worldBroadcast",
+      "name": "Alemania · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "DE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "423 señales de TV y 27 emisoras de Alemania.",
+      "catalogSha256": "d282e1c81b738113cf84ce4b06fd9844ab825e69774b405bd66a419ff0687436"
+    },
+    {
+      "id": "cuytv-plugin-mundo-de-2",
+      "kind": "worldBroadcast",
+      "name": "Alemania · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "DE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 309 emisoras de Alemania.",
+      "catalogSha256": "f69247163d22d308507767c8787e7c0a37abe2703929c6fe198384bb9b937113"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ad",
+      "kind": "worldBroadcast",
+      "name": "Andorra",
+      "version": "0.1.0",
+      "aliases": [
+        "AD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 7 emisoras de Andorra.",
+      "catalogSha256": "4f7070761da9110b617ebceba2ff4fd0c414fab75566e1c85a4e0298574bbd12"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ao",
+      "kind": "worldBroadcast",
+      "name": "Angola",
+      "version": "0.1.0",
+      "aliases": [
+        "AO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 62 emisoras de Angola.",
+      "catalogSha256": "b5a9d53a99d5cf8f80aa7b0d0a323d3b46ff2be85cecf2f49cbf4478e6dc218d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-aq",
+      "kind": "worldBroadcast",
+      "name": "Antártida",
+      "version": "0.1.0",
+      "aliases": [
+        "AQ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 5 emisoras de Antártida.",
+      "catalogSha256": "0bdf99cd978972d6ef6b97f77cf43a3ad9f511935a3fdaa5d793927e1fe803e0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ag",
+      "kind": "worldBroadcast",
+      "name": "Antigua y Barbuda",
+      "version": "0.1.0",
+      "aliases": [
+        "AG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 3 emisoras de Antigua y Barbuda.",
+      "catalogSha256": "89e1efd74c3fb42444567cca00712f6618eda0a59ce1711bfbe302da868a9ebc"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sa",
+      "kind": "worldBroadcast",
+      "name": "Arabia Saudí",
+      "version": "0.1.0",
+      "aliases": [
+        "SA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "63 señales de TV y 31 emisoras de Arabia Saudí.",
+      "catalogSha256": "00aa6b903cb8ab590bd12f4a6fdccdde0aa3c3c863799ab9cf5e1b09b31cca69"
+    },
+    {
+      "id": "cuytv-plugin-mundo-dz",
+      "kind": "worldBroadcast",
+      "name": "Argelia",
+      "version": "0.1.0",
+      "aliases": [
+        "DZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 94 emisoras de Argelia.",
+      "catalogSha256": "af1ebb1703efbdd3b5101b62bd315af70e3227a2248d80c6270c71002a560068"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ar",
+      "kind": "worldBroadcast",
+      "name": "Argentina · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "AR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "163 señales de TV y 287 emisoras de Argentina.",
+      "catalogSha256": "d066fef73cd0b5764e65ee455832d2f84fcbe255df8c7ef0ac367a6861596a25"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ar-2",
+      "kind": "worldBroadcast",
+      "name": "Argentina · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "AR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 121 emisoras de Argentina.",
+      "catalogSha256": "9172d184a460ccdd42dbaf97be7e8a364085d3c3345a3cb903b909994d80af40"
+    },
+    {
+      "id": "cuytv-plugin-mundo-am",
+      "kind": "worldBroadcast",
+      "name": "Armenia",
+      "version": "0.1.0",
+      "aliases": [
+        "AM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "7 señales de TV y 12 emisoras de Armenia.",
+      "catalogSha256": "c0ca26336939ccb806d1e927861a23201b8111d279018d1e55b2ea28f778f4b0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-aw",
+      "kind": "worldBroadcast",
+      "name": "Aruba",
+      "version": "0.1.0",
+      "aliases": [
+        "AW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "13 señales de TV y 14 emisoras de Aruba.",
+      "catalogSha256": "623530f7c207bc7e25c10fa43720348f96c5f4aa8855bf0daa6acc63e84dd302"
+    },
+    {
+      "id": "cuytv-plugin-mundo-au",
+      "kind": "worldBroadcast",
+      "name": "Australia",
+      "version": "0.1.0",
+      "aliases": [
+        "AU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "52 señales de TV y 234 emisoras de Australia.",
+      "catalogSha256": "8e8abf513e249be65a2a6a5ab07cbea4312843690056a074638e30b3d58a0c0a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-at",
+      "kind": "worldBroadcast",
+      "name": "Austria",
+      "version": "0.1.0",
+      "aliases": [
+        "AT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "47 señales de TV y 312 emisoras de Austria.",
+      "catalogSha256": "6dcab1a18c67152be33123edf6fe3c61b0db940f41c6820880c703dd844120f7"
+    },
+    {
+      "id": "cuytv-plugin-mundo-az",
+      "kind": "worldBroadcast",
+      "name": "Azerbaiyán",
+      "version": "0.1.0",
+      "aliases": [
+        "AZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "19 señales de TV y 34 emisoras de Azerbaiyán.",
+      "catalogSha256": "5541605dff3eaf4a784d7ac38311f0074ec326a624871fa60e7ff847d56ab6b6"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bs",
+      "kind": "worldBroadcast",
+      "name": "Bahamas",
+      "version": "0.1.0",
+      "aliases": [
+        "BS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 7 emisoras de Bahamas.",
+      "catalogSha256": "137f34b8db507c66f552486a0c1bba59b40c4f1010eb490bbcc38455791461ae"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bd",
+      "kind": "worldBroadcast",
+      "name": "Bangladés",
+      "version": "0.1.0",
+      "aliases": [
+        "BD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "27 señales de TV y 20 emisoras de Bangladés.",
+      "catalogSha256": "846a876c51a1d11291956743485f503bde10d5656dd362c71c7f5927d53bdc64"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bb",
+      "kind": "worldBroadcast",
+      "name": "Barbados",
+      "version": "0.1.0",
+      "aliases": [
+        "BB",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 8 emisoras de Barbados.",
+      "catalogSha256": "6f96869cef67704d173c576eeb44f54495cb0fadc0a01d2672b5f4f277aa2254"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bh",
+      "kind": "worldBroadcast",
+      "name": "Baréin",
+      "version": "0.1.0",
+      "aliases": [
+        "BH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "5 señales de TV y 12 emisoras de Baréin.",
+      "catalogSha256": "2a7ccbda7df75f428d9d4455fd2229f68e144bc3cbd3f7830e624125b54ca504"
+    },
+    {
+      "id": "cuytv-plugin-mundo-be",
+      "kind": "worldBroadcast",
+      "name": "Bélgica",
+      "version": "0.1.0",
+      "aliases": [
+        "BE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "44 señales de TV y 312 emisoras de Bélgica.",
+      "catalogSha256": "7ceef3cca77a930692aee64f6988b9111488ccd5d07933aef305974ed08c95ca"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bz",
+      "kind": "worldBroadcast",
+      "name": "Belice",
+      "version": "0.1.0",
+      "aliases": [
+        "BZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 4 emisoras de Belice.",
+      "catalogSha256": "6b7b4aa2922f31941d62f452f75cb8109529bdbf5053d569760038547e9b05f5"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bj",
+      "kind": "worldBroadcast",
+      "name": "Benín",
+      "version": "0.1.0",
+      "aliases": [
+        "BJ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "12 señales de TV y 17 emisoras de Benín.",
+      "catalogSha256": "00fcf5ca6c1ce38f5490a208c41b0128e2b080924cce7fbacaaec0ad01542332"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bm",
+      "kind": "worldBroadcast",
+      "name": "Bermudas",
+      "version": "0.1.0",
+      "aliases": [
+        "BM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 8 emisoras de Bermudas.",
+      "catalogSha256": "23c49c3efd8eab03a5336623a0eef96398b2712f654a5b89b52a399ece7df4c1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-by",
+      "kind": "worldBroadcast",
+      "name": "Bielorrusia",
+      "version": "0.1.0",
+      "aliases": [
+        "BY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "17 señales de TV y 38 emisoras de Bielorrusia.",
+      "catalogSha256": "e20a36f21bfb8ef24cc13c3455eb61f8cff79b3d437ddb0743ba6aaa6e0abb56"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bo",
+      "kind": "worldBroadcast",
+      "name": "Bolivia",
+      "version": "0.1.0",
+      "aliases": [
+        "BO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "90 señales de TV y 138 emisoras de Bolivia.",
+      "catalogSha256": "ab8d8813d9137fd6a64dd4f9abad5f8f86208bc2b1cee86d1c9b34c470de45d8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ba",
+      "kind": "worldBroadcast",
+      "name": "Bosnia y Herzegovina",
+      "version": "0.1.0",
+      "aliases": [
+        "BA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "13 señales de TV y 67 emisoras de Bosnia y Herzegovina.",
+      "catalogSha256": "e3a37deee400a17f4c5df0e24906af7d9a2e769b19fa5770ae63a8966d22f8cf"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bw",
+      "kind": "worldBroadcast",
+      "name": "Botsuana",
+      "version": "0.1.0",
+      "aliases": [
+        "BW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Botsuana.",
+      "catalogSha256": "ab29248af159967157fe8eb37e983f0c8eb16afa00b5250fbd2ac5a57f14acdc"
+    },
+    {
+      "id": "cuytv-plugin-mundo-br",
+      "kind": "worldBroadcast",
+      "name": "Brasil · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "BR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "215 señales de TV y 235 emisoras de Brasil.",
+      "catalogSha256": "38ad35106318f5ffcbce51b826ac877c4f77147d0cebc9eb2e769e7effd541e5"
+    },
+    {
+      "id": "cuytv-plugin-mundo-br-2",
+      "kind": "worldBroadcast",
+      "name": "Brasil · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "BR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 197 emisoras de Brasil.",
+      "catalogSha256": "d1be2de4276d586db3d7d76c5477df65426b4c27a4714d55ec3478e5a498374a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bn",
+      "kind": "worldBroadcast",
+      "name": "Brunéi",
+      "version": "0.1.0",
+      "aliases": [
+        "BN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 2 emisoras de Brunéi.",
+      "catalogSha256": "17225ed21461596efa83610b4245c11dc0cedaeedc0069ecd09a46467c8c3816"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bg",
+      "kind": "worldBroadcast",
+      "name": "Bulgaria",
+      "version": "0.1.0",
+      "aliases": [
+        "BG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "23 señales de TV y 209 emisoras de Bulgaria.",
+      "catalogSha256": "ce81024b807feda06d6c36824ffde448723da59c78c905e7ab4cf4b74518f495"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bf",
+      "kind": "worldBroadcast",
+      "name": "Burkina Faso",
+      "version": "0.1.0",
+      "aliases": [
+        "BF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 4 emisoras de Burkina Faso.",
+      "catalogSha256": "bcab791b4f50255d802d8e4610b57307e0fd05d312ea17e5d55217cf7713e4af"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bi",
+      "kind": "worldBroadcast",
+      "name": "Burundi",
+      "version": "0.1.0",
+      "aliases": [
+        "BI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 4 emisoras de Burundi.",
+      "catalogSha256": "1b4faa8e846395c07467a9575280ef93a308219930a034627b7f9ae917f8e999"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bt",
+      "kind": "worldBroadcast",
+      "name": "Bután",
+      "version": "0.1.0",
+      "aliases": [
+        "BT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Bután.",
+      "catalogSha256": "d9abb243079fd7542d7a0f71c31428e8e8b55e9a26ef718e2a6a442a6e8b8aa8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cv",
+      "kind": "worldBroadcast",
+      "name": "Cabo Verde",
+      "version": "0.1.0",
+      "aliases": [
+        "CV",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 14 emisoras de Cabo Verde.",
+      "catalogSha256": "94bc65a058874a15c6344f4ca90a98defd01f1eca89d1d070fdfb987e0049ff2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kh",
+      "kind": "worldBroadcast",
+      "name": "Camboya",
+      "version": "0.1.0",
+      "aliases": [
+        "KH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "28 señales de TV y 7 emisoras de Camboya.",
+      "catalogSha256": "bef62b71b87c5bc7928519295ee83d6c8fcb1f08b77478a0df6c4e911240e0c9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cm",
+      "kind": "worldBroadcast",
+      "name": "Camerún",
+      "version": "0.1.0",
+      "aliases": [
+        "CM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 45 emisoras de Camerún.",
+      "catalogSha256": "9588a9eebb8b12b4b72d46d256e736bb58a1b8da6e7d6b63dc2c8f2d4306a9dd"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ca",
+      "kind": "worldBroadcast",
+      "name": "Canadá · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "CA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "192 señales de TV y 258 emisoras de Canadá.",
+      "catalogSha256": "bbc480ed1ca28c1632a2132c81af827bf100c780f225672a4d3a5993fef23aa5"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ca-2",
+      "kind": "worldBroadcast",
+      "name": "Canadá · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "CA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 96 emisoras de Canadá.",
+      "catalogSha256": "4f52534472adf601c89ce03e23e9eda0148bcd1cbc75b9655eb6794e3b26f286"
+    },
+    {
+      "id": "cuytv-plugin-mundo-bq",
+      "kind": "worldBroadcast",
+      "name": "Caribe neerlandés",
+      "version": "0.1.0",
+      "aliases": [
+        "BQ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 6 emisoras de Caribe neerlandés.",
+      "catalogSha256": "c66d496356c659e0306773380038057434b73b634c82e9f113b1e089ca4e02d3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-qa",
+      "kind": "worldBroadcast",
+      "name": "Catar",
+      "version": "0.1.0",
+      "aliases": [
+        "QA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "51 señales de TV y 10 emisoras de Catar.",
+      "catalogSha256": "ab98ead317df69a42568c9fb1ad5fb7ace5cdcfefe780f5e39481c4771bd23e4"
+    },
+    {
+      "id": "cuytv-plugin-mundo-td",
+      "kind": "worldBroadcast",
+      "name": "Chad",
+      "version": "0.1.0",
+      "aliases": [
+        "TD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 3 emisoras de Chad.",
+      "catalogSha256": "9cdc6f6d56da810f96a2aaaf2ca44af4755cc3a418213eb86f05cf8c1f9c2899"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cz",
+      "kind": "worldBroadcast",
+      "name": "Chequia",
+      "version": "0.1.0",
+      "aliases": [
+        "CZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "30 señales de TV y 191 emisoras de Chequia.",
+      "catalogSha256": "2efa588fc69da9e6ccd817cd5f4e2bcf6c8fd2b3262c22e4c08a5dd79ede8678"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cl",
+      "kind": "worldBroadcast",
+      "name": "Chile · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "CL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "201 señales de TV y 249 emisoras de Chile.",
+      "catalogSha256": "398ad9c3142f1b3daaa0db9e478e4d47980797e4a05886fa0f603aba65a57fb9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cl-2",
+      "kind": "worldBroadcast",
+      "name": "Chile · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "CL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 170 emisoras de Chile.",
+      "catalogSha256": "468e3ad25e9ec6ec840809caf6992763ef94632cde8e713b7ea0292acfedf2dd"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cn",
+      "kind": "worldBroadcast",
+      "name": "China",
+      "version": "0.1.0",
+      "aliases": [
+        "CN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "82 señales de TV y 148 emisoras de China.",
+      "catalogSha256": "9372782309beec388c2ca2c9a622a02590f6c971893961b9cd0a3bdb4994ce9f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cy",
+      "kind": "worldBroadcast",
+      "name": "Chipre",
+      "version": "0.1.0",
+      "aliases": [
+        "CY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 52 emisoras de Chipre.",
+      "catalogSha256": "e76fe08145df82b246858abef20f903fe0c6b9160146c9ead179cac1319b2afd"
+    },
+    {
+      "id": "cuytv-plugin-mundo-va",
+      "kind": "worldBroadcast",
+      "name": "Ciudad del Vaticano",
+      "version": "0.1.0",
+      "aliases": [
+        "VA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 13 emisoras de Ciudad del Vaticano.",
+      "catalogSha256": "bf5f710eeff417de2cc94cb460ac7b72b2338e40e9ec6a5064b6d29c4391a1a1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-co",
+      "kind": "worldBroadcast",
+      "name": "Colombia · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "CO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "115 señales de TV y 335 emisoras de Colombia.",
+      "catalogSha256": "aced24e2fa96a72760b40d40b2f55bc85ede3f0d6fe4446f8ee532897e52a427"
+    },
+    {
+      "id": "cuytv-plugin-mundo-co-2",
+      "kind": "worldBroadcast",
+      "name": "Colombia · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "CO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 101 emisoras de Colombia.",
+      "catalogSha256": "e4b82f8c868d21508b6a10b7e16c9b6f620308852cd2a10e19603de9e57dcfb3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-km",
+      "kind": "worldBroadcast",
+      "name": "Comoras",
+      "version": "0.1.0",
+      "aliases": [
+        "KM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 3 emisoras de Comoras.",
+      "catalogSha256": "f008f3daee12fa22573b20a0301ec460f250864878799ce4d92dc64e540e9d57"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cg",
+      "kind": "worldBroadcast",
+      "name": "Congo",
+      "version": "0.1.0",
+      "aliases": [
+        "CG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 5 emisoras de Congo.",
+      "catalogSha256": "2ed9e3155114939fd2f9118bd9ba350ef8d5a7bbef297597d57015fecbfad218"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kp",
+      "kind": "worldBroadcast",
+      "name": "Corea del Norte",
+      "version": "0.1.0",
+      "aliases": [
+        "KP",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 3 emisoras de Corea del Norte.",
+      "catalogSha256": "27df68b54a2c7ad6bc90b250ad529a2b36f99e32a7410469feafdc0d3a3854fd"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kr",
+      "kind": "worldBroadcast",
+      "name": "Corea del Sur",
+      "version": "0.1.0",
+      "aliases": [
+        "KR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "55 señales de TV y 34 emisoras de Corea del Sur.",
+      "catalogSha256": "9a77bf33c1b2de04072011670bf5dc4ad21fe27f60d2224ee78d49555218f60e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cr",
+      "kind": "worldBroadcast",
+      "name": "Costa Rica",
+      "version": "0.1.0",
+      "aliases": [
+        "CR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "64 señales de TV y 47 emisoras de Costa Rica.",
+      "catalogSha256": "57d2cd8b31dc3828c671eb65e2acc0b0e1907fe2e9cd5838c39b1223081b8d79"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ci",
+      "kind": "worldBroadcast",
+      "name": "Côte d’Ivoire",
+      "version": "0.1.0",
+      "aliases": [
+        "CI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "19 señales de TV y 55 emisoras de Côte d’Ivoire.",
+      "catalogSha256": "80cc60b2d1429df941c5610a46f3f590522c5b5588b10c557e13395b5cd7e126"
+    },
+    {
+      "id": "cuytv-plugin-mundo-hr",
+      "kind": "worldBroadcast",
+      "name": "Croacia",
+      "version": "0.1.0",
+      "aliases": [
+        "HR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "11 señales de TV y 121 emisoras de Croacia.",
+      "catalogSha256": "db97b119877a6d9ea11b2b1de3e4c6b813ed27fcc67eadc36020f24d5d65d783"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cu",
+      "kind": "worldBroadcast",
+      "name": "Cuba",
+      "version": "0.1.0",
+      "aliases": [
+        "CU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 19 emisoras de Cuba.",
+      "catalogSha256": "c84e057810719e0391be5ce253d3d93fc9d8f2bfcf8496263502f36d69255f3e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cw",
+      "kind": "worldBroadcast",
+      "name": "Curazao",
+      "version": "0.1.0",
+      "aliases": [
+        "CW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 18 emisoras de Curazao.",
+      "catalogSha256": "ef7866c40c9d11d347e3c281780f383ee50a1a0ade9041b75e700509e5ec3047"
+    },
+    {
+      "id": "cuytv-plugin-mundo-dk",
+      "kind": "worldBroadcast",
+      "name": "Dinamarca",
+      "version": "0.1.0",
+      "aliases": [
+        "DK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "7 señales de TV y 157 emisoras de Dinamarca.",
+      "catalogSha256": "18f704a66ffaa201c5cb63dfa5536ae0b09e3c851fea2526bd362920fa155f85"
+    },
+    {
+      "id": "cuytv-plugin-mundo-dm",
+      "kind": "worldBroadcast",
+      "name": "Dominica",
+      "version": "0.1.0",
+      "aliases": [
+        "DM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 14 emisoras de Dominica.",
+      "catalogSha256": "ed5f0a139a660b51383b65e50c5b65108101244c8737ed14afa67633f7655feb"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ec",
+      "kind": "worldBroadcast",
+      "name": "Ecuador",
+      "version": "0.1.0",
+      "aliases": [
+        "EC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "74 señales de TV y 256 emisoras de Ecuador.",
+      "catalogSha256": "4d1f231b6ea418b2e269f4d2e5e06692d3f3bf07195e928fff04f35491e3b68c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-eg",
+      "kind": "worldBroadcast",
+      "name": "Egipto",
+      "version": "0.1.0",
+      "aliases": [
+        "EG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 57 emisoras de Egipto.",
+      "catalogSha256": "8112900576fa6f2dff1cc16efe19912346dadb882adf8475d66f2df5ed363ad3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sv",
+      "kind": "worldBroadcast",
+      "name": "El Salvador",
+      "version": "0.1.0",
+      "aliases": [
+        "SV",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "32 señales de TV y 68 emisoras de El Salvador.",
+      "catalogSha256": "7702ae9d5aa9d28d8e8d2d07c2fd487dcc9a4e923487f1e42c231c31646d2193"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ae",
+      "kind": "worldBroadcast",
+      "name": "Emiratos Árabes Unidos · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "AE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "45 señales de TV y 405 emisoras de Emiratos Árabes Unidos.",
+      "catalogSha256": "ff6de160940bfb6b7de69e7d32e44625b96abaf29548b137d5b692f66454e148"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ae-2",
+      "kind": "worldBroadcast",
+      "name": "Emiratos Árabes Unidos · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "AE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 20 emisoras de Emiratos Árabes Unidos.",
+      "catalogSha256": "531767bae8ae8ce17eb65df9af9695197e9bcfde8786adcd5a04a08a2f31f089"
+    },
+    {
+      "id": "cuytv-plugin-mundo-er",
+      "kind": "worldBroadcast",
+      "name": "Eritrea",
+      "version": "0.1.0",
+      "aliases": [
+        "ER",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 3 emisoras de Eritrea.",
+      "catalogSha256": "074cacacbfd166ff57828a48f81ccf90e4446a5ffbb3dfba07cf891c33b7fbcb"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sk",
+      "kind": "worldBroadcast",
+      "name": "Eslovaquia",
+      "version": "0.1.0",
+      "aliases": [
+        "SK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "30 señales de TV y 84 emisoras de Eslovaquia.",
+      "catalogSha256": "a46a3eb3bea278f26a0426451679deeb447e2f4069995456937eb0b3553ec738"
+    },
+    {
+      "id": "cuytv-plugin-mundo-si",
+      "kind": "worldBroadcast",
+      "name": "Eslovenia",
+      "version": "0.1.0",
+      "aliases": [
+        "SI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "12 señales de TV y 63 emisoras de Eslovenia.",
+      "catalogSha256": "aeed1c9f8ae245baec8dc7e63cffc78e28be3bd52a11793348d483743ce85704"
+    },
+    {
+      "id": "cuytv-plugin-mundo-es",
+      "kind": "worldBroadcast",
+      "name": "España · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "ES",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "263 señales de TV y 187 emisoras de España.",
+      "catalogSha256": "a8406e0e8d5596d472a96ee3406a61b2ad9ebf6a7ecd89c2b157a8d126e3729c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-es-2",
+      "kind": "worldBroadcast",
+      "name": "España · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "ES",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 179 emisoras de España.",
+      "catalogSha256": "e9c852a64b75903569161f4828c202d6444f4ca850a77f92b08659a319df1f0f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Estados Unidos.",
+      "catalogSha256": "dc3749d829523e8d03cdf229d44375a9dfe191706eb9a4b84a725e47d42a2a01"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us-2",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Estados Unidos.",
+      "catalogSha256": "8cfd073d691bd3181864c8ce9a71c0d047151147faf5c1be5c0d147f5d0f2774"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us-3",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 3",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Estados Unidos.",
+      "catalogSha256": "2daa287c8055ff93e6c05d3894e5fc70ab0a615158c34e0d0234673fba5db3ac"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us-4",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 4",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Estados Unidos.",
+      "catalogSha256": "308e1bc31e4654ee691e66432c3fc8573939bf0928c3cc6f66f40458e3bcccff"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us-5",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 5",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Estados Unidos.",
+      "catalogSha256": "16d56dddb63360f911ff872a32c0ee102158af56560f1c95bfa079913b683349"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us-6",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 6",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Estados Unidos.",
+      "catalogSha256": "be76f6b85b605e194d2d442fb975ea5a33b903287e23627bd37fc8f5249a9da3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-us-7",
+      "kind": "worldBroadcast",
+      "name": "Estados Unidos · 7",
+      "version": "0.1.0",
+      "aliases": [
+        "US",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "16 señales de TV y 316 emisoras de Estados Unidos.",
+      "catalogSha256": "0af9271d97ce0828922f012d39e0677f638c632977ccd745802b6264abb09d4a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ee",
+      "kind": "worldBroadcast",
+      "name": "Estonia",
+      "version": "0.1.0",
+      "aliases": [
+        "EE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "27 señales de TV y 90 emisoras de Estonia.",
+      "catalogSha256": "378d1b318d979ad24272acdde27cfd2d38695f996801073ff418565056210d0a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sz",
+      "kind": "worldBroadcast",
+      "name": "Esuatini",
+      "version": "0.1.0",
+      "aliases": [
+        "SZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Esuatini.",
+      "catalogSha256": "d473540015cc99c14d177814401f3745026ddab8947b3692819ddca4fbb18fd4"
+    },
+    {
+      "id": "cuytv-plugin-mundo-et",
+      "kind": "worldBroadcast",
+      "name": "Etiopía",
+      "version": "0.1.0",
+      "aliases": [
+        "ET",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 27 emisoras de Etiopía.",
+      "catalogSha256": "64b0c25e8c485fef8251e66b9b2a3a4ff2935466a1e3987b6a652ad4025024d2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ph",
+      "kind": "worldBroadcast",
+      "name": "Filipinas",
+      "version": "0.1.0",
+      "aliases": [
+        "PH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "12 señales de TV y 272 emisoras de Filipinas.",
+      "catalogSha256": "0118e24a44ee6d27128762cbefe76c4b6f29e7f3cc1d39afa8270b9a234a3bdf"
+    },
+    {
+      "id": "cuytv-plugin-mundo-fi",
+      "kind": "worldBroadcast",
+      "name": "Finlandia",
+      "version": "0.1.0",
+      "aliases": [
+        "FI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "30 señales de TV y 97 emisoras de Finlandia.",
+      "catalogSha256": "e1d63883e4e433222c54e734608e54e1b300d92ba2b051dc9b84252f48d57452"
+    },
+    {
+      "id": "cuytv-plugin-mundo-fj",
+      "kind": "worldBroadcast",
+      "name": "Fiyi",
+      "version": "0.1.0",
+      "aliases": [
+        "FJ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 17 emisoras de Fiyi.",
+      "catalogSha256": "ecceece0ece638ce938711017eb709b8b875e752699e2fbd3c37b69c7613cae5"
+    },
+    {
+      "id": "cuytv-plugin-mundo-fr",
+      "kind": "worldBroadcast",
+      "name": "Francia · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "FR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "280 señales de TV y 170 emisoras de Francia.",
+      "catalogSha256": "9ecfd8b35163a81ac79cca5b76756788ccd1ab31dee904dc015931bb340b0382"
+    },
+    {
+      "id": "cuytv-plugin-mundo-fr-2",
+      "kind": "worldBroadcast",
+      "name": "Francia · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "FR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 127 emisoras de Francia.",
+      "catalogSha256": "55945b1680e154d7e4f4ff1cdedb0d70f122abe5bbfda35f5adce9952988b32f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ga",
+      "kind": "worldBroadcast",
+      "name": "Gabón",
+      "version": "0.1.0",
+      "aliases": [
+        "GA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Gabón.",
+      "catalogSha256": "cd616b0d888df7e2f914f2b5f545bf18eb5670e1fbcda7d07b072a08ef87b813"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gm",
+      "kind": "worldBroadcast",
+      "name": "Gambia",
+      "version": "0.1.0",
+      "aliases": [
+        "GM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 2 emisoras de Gambia.",
+      "catalogSha256": "6efc7614af671fb892432b48bbca174ebe4ffd69585669fed7fa39626c7a6e36"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ge",
+      "kind": "worldBroadcast",
+      "name": "Georgia",
+      "version": "0.1.0",
+      "aliases": [
+        "GE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "12 señales de TV y 18 emisoras de Georgia.",
+      "catalogSha256": "c60504c95274c02f9eef3a7512ab0c3d06ed3138944700300d8710df52d785b8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gh",
+      "kind": "worldBroadcast",
+      "name": "Ghana",
+      "version": "0.1.0",
+      "aliases": [
+        "GH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "13 señales de TV y 161 emisoras de Ghana.",
+      "catalogSha256": "90e223b4553e7a9535f6d463ae783797bf232115d26edf831883c74764798675"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gi",
+      "kind": "worldBroadcast",
+      "name": "Gibraltar",
+      "version": "0.1.0",
+      "aliases": [
+        "GI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Gibraltar.",
+      "catalogSha256": "2ffe2ae2e33d2f69c379405c93cff286cdc175625d7aa029c74aaba72d4057d7"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gd",
+      "kind": "worldBroadcast",
+      "name": "Granada",
+      "version": "0.1.0",
+      "aliases": [
+        "GD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 11 emisoras de Granada.",
+      "catalogSha256": "5166caeda6c39eedbea33eb8ed7710ea303e6bcb4941dda79cef5ae2b1eabfb9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gr",
+      "kind": "worldBroadcast",
+      "name": "Grecia",
+      "version": "0.1.0",
+      "aliases": [
+        "GR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "57 señales de TV y 298 emisoras de Grecia.",
+      "catalogSha256": "298ff4e64f3746e5bd00eb3fb157f42f4a984cbbfb50140b0fa6fde99892747f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gl",
+      "kind": "worldBroadcast",
+      "name": "Groenlandia",
+      "version": "0.1.0",
+      "aliases": [
+        "GL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 3 emisoras de Groenlandia.",
+      "catalogSha256": "aba57b7f826873e19e4278a928cfb6e05f89eb83ab4b00c93f80676792c3bd0e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gp",
+      "kind": "worldBroadcast",
+      "name": "Guadalupe",
+      "version": "0.1.0",
+      "aliases": [
+        "GP",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 24 emisoras de Guadalupe.",
+      "catalogSha256": "6555d377c8bf7064c318d97acdf8a9822b303217bcc3b3885dca7d8bef6a7193"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gu",
+      "kind": "worldBroadcast",
+      "name": "Guam",
+      "version": "0.1.0",
+      "aliases": [
+        "GU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 11 emisoras de Guam.",
+      "catalogSha256": "32242335fcf4862e1eff82cf548c6102b0c23cb2edc66b981604b03018f3fc4d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gt",
+      "kind": "worldBroadcast",
+      "name": "Guatemala",
+      "version": "0.1.0",
+      "aliases": [
+        "GT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "62 señales de TV y 77 emisoras de Guatemala.",
+      "catalogSha256": "e1d82384e960587d40fb8e8a61c4ee2bb292a03c608da4725cab1992b96581d3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gf",
+      "kind": "worldBroadcast",
+      "name": "Guayana Francesa",
+      "version": "0.1.0",
+      "aliases": [
+        "GF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 2 emisoras de Guayana Francesa.",
+      "catalogSha256": "87392266182a3ff70a580fca70a7c0a1360b55406e7386d75c37a99360c7dff9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gg",
+      "kind": "worldBroadcast",
+      "name": "Guernesey",
+      "version": "0.1.0",
+      "aliases": [
+        "GG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Guernesey.",
+      "catalogSha256": "0ae8958452e52df72a369a2d0d41ab40b9146a9cb2821d2baa76efbf6b79d153"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gn",
+      "kind": "worldBroadcast",
+      "name": "Guinea",
+      "version": "0.1.0",
+      "aliases": [
+        "GN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "9 señales de TV y 7 emisoras de Guinea.",
+      "catalogSha256": "aff2c6cc9de664326ff73cdb588bb3aed3d7a332834b7d1e36fe383dd86ab585"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gq",
+      "kind": "worldBroadcast",
+      "name": "Guinea Ecuatorial",
+      "version": "0.1.0",
+      "aliases": [
+        "GQ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 0 emisoras de Guinea Ecuatorial.",
+      "catalogSha256": "e133a3659dd6006ea771760f9887a505713ca9a06c98b0057e86e64862ed6707"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gw",
+      "kind": "worldBroadcast",
+      "name": "Guinea-Bisáu",
+      "version": "0.1.0",
+      "aliases": [
+        "GW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Guinea-Bisáu.",
+      "catalogSha256": "0536eeb6dac0e7e03b71569982cca28bc33c9c31b3e3c8f4d5664089301b601a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gy",
+      "kind": "worldBroadcast",
+      "name": "Guyana",
+      "version": "0.1.0",
+      "aliases": [
+        "GY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 13 emisoras de Guyana.",
+      "catalogSha256": "76a9afcb2fccdebb2e005f8d450ed1e5ae1515482a7e888edb316343b41318a6"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ht",
+      "kind": "worldBroadcast",
+      "name": "Haití",
+      "version": "0.1.0",
+      "aliases": [
+        "HT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 45 emisoras de Haití.",
+      "catalogSha256": "16db27db7f64cee65869f70c8e47b9a9cc09f99d34d1a1cf6e886b747b834b98"
+    },
+    {
+      "id": "cuytv-plugin-mundo-hn",
+      "kind": "worldBroadcast",
+      "name": "Honduras",
+      "version": "0.1.0",
+      "aliases": [
+        "HN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "82 señales de TV y 123 emisoras de Honduras.",
+      "catalogSha256": "501f5a65ae260fafa38df2131d99b3cbf55472b333e404a407a5de01f955b57c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-hu",
+      "kind": "worldBroadcast",
+      "name": "Hungría",
+      "version": "0.1.0",
+      "aliases": [
+        "HU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "65 señales de TV y 231 emisoras de Hungría.",
+      "catalogSha256": "8e041b851bd1b63b5e4e0251df53c2759ecce42abca0e8589ccc5bb959733c62"
+    },
+    {
+      "id": "cuytv-plugin-mundo-in",
+      "kind": "worldBroadcast",
+      "name": "India · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "IN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de India.",
+      "catalogSha256": "ad32bf568dfb96983d1f738299005bfb248f00b994bec25ff7ea03a6e11c5ce8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-in-2",
+      "kind": "worldBroadcast",
+      "name": "India · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "IN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de India.",
+      "catalogSha256": "50438158a496f49811b67cbc157ddd524d085be4865c83b79fd7a63abd9643f0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-in-3",
+      "kind": "worldBroadcast",
+      "name": "India · 3",
+      "version": "0.1.0",
+      "aliases": [
+        "IN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de India.",
+      "catalogSha256": "b794a5580f7e674c4b9077c0ec2001e623e8dc6c7cf81fee152afb61858c0f3a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-in-4",
+      "kind": "worldBroadcast",
+      "name": "India · 4",
+      "version": "0.1.0",
+      "aliases": [
+        "IN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "295 señales de TV y 155 emisoras de India.",
+      "catalogSha256": "d2ed90a5049734db72c47460d8e18f4bd9c0f25e8fcf27f6d8856f31df5b8200"
+    },
+    {
+      "id": "cuytv-plugin-mundo-in-5",
+      "kind": "worldBroadcast",
+      "name": "India · 5",
+      "version": "0.1.0",
+      "aliases": [
+        "IN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 204 emisoras de India.",
+      "catalogSha256": "fbe80ae3ffc2e7df33dcf3e85ef828049ccb808e0859b8e9785baa21f36de09e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-id",
+      "kind": "worldBroadcast",
+      "name": "Indonesia · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "ID",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "88 señales de TV y 362 emisoras de Indonesia.",
+      "catalogSha256": "1ea7ace760947badd11ee40b7001c6ebfd522db49a8ff302314d449f5e071f3f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-id-2",
+      "kind": "worldBroadcast",
+      "name": "Indonesia · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "ID",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 45 emisoras de Indonesia.",
+      "catalogSha256": "753e617ae5b3c90faa0985c7e322ac09d3d60816150fd1a747920c96dad2b06b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-iq",
+      "kind": "worldBroadcast",
+      "name": "Irak",
+      "version": "0.1.0",
+      "aliases": [
+        "IQ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "61 señales de TV y 21 emisoras de Irak.",
+      "catalogSha256": "62c9ede0bdc0a72730b643ab828331715ecb675a5b4db758ff778ac95609a991"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ir",
+      "kind": "worldBroadcast",
+      "name": "Irán",
+      "version": "0.1.0",
+      "aliases": [
+        "IR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "120 señales de TV y 15 emisoras de Irán.",
+      "catalogSha256": "1788116416f285798d0497d70de4ed040aaba735b7994f0d6eea6cfd5bc3e9ac"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ie",
+      "kind": "worldBroadcast",
+      "name": "Irlanda",
+      "version": "0.1.0",
+      "aliases": [
+        "IE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 176 emisoras de Irlanda.",
+      "catalogSha256": "30f80312fc93d80548ebd8cb53ee5076831321ffe4945ac534a473be426cb43a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-im",
+      "kind": "worldBroadcast",
+      "name": "Isla de Man",
+      "version": "0.1.0",
+      "aliases": [
+        "IM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Isla de Man.",
+      "catalogSha256": "85c42612c9161adb61d2bcbbd1294dd9f372678a82c37d4710384178c75af33c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cx",
+      "kind": "worldBroadcast",
+      "name": "Isla de Navidad",
+      "version": "0.1.0",
+      "aliases": [
+        "CX",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Isla de Navidad.",
+      "catalogSha256": "34fbe075caa88ce3bc3c8fe06aeb037c132f852cda9e271434f7cf655b8dd317"
+    },
+    {
+      "id": "cuytv-plugin-mundo-is",
+      "kind": "worldBroadcast",
+      "name": "Islandia",
+      "version": "0.1.0",
+      "aliases": [
+        "IS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 22 emisoras de Islandia.",
+      "catalogSha256": "7e514385c71cdc583627be4facfec3341ff88f128cf3ba5e16539959bd1fe668"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ky",
+      "kind": "worldBroadcast",
+      "name": "Islas Caimán",
+      "version": "0.1.0",
+      "aliases": [
+        "KY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 11 emisoras de Islas Caimán.",
+      "catalogSha256": "29c63a2adeb797e7e4e287d8ce61a1927fa102bbb08a3ca1e64f738a9cf94ae9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cc",
+      "kind": "worldBroadcast",
+      "name": "Islas Cocos",
+      "version": "0.1.0",
+      "aliases": [
+        "CC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Islas Cocos.",
+      "catalogSha256": "aa9107825853b8489a73102551a24df3b5aac3a4d20e2272247c2279468b13c3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ck",
+      "kind": "worldBroadcast",
+      "name": "Islas Cook",
+      "version": "0.1.0",
+      "aliases": [
+        "CK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Islas Cook.",
+      "catalogSha256": "cf7198867164b555dda5b943328abcd50dccba2faf2c4a2d2968cf6585700d0d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-fo",
+      "kind": "worldBroadcast",
+      "name": "Islas Feroe",
+      "version": "0.1.0",
+      "aliases": [
+        "FO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 6 emisoras de Islas Feroe.",
+      "catalogSha256": "c2f073119d8eebdd4856945343a502991a406ac2ff8830a9bb6c1ab7a5aad012"
+    },
+    {
+      "id": "cuytv-plugin-mundo-fk",
+      "kind": "worldBroadcast",
+      "name": "Islas Malvinas",
+      "version": "0.1.0",
+      "aliases": [
+        "FK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 3 emisoras de Islas Malvinas.",
+      "catalogSha256": "4a5b5afabbbda7d693e7d47a81b6eca4b9eab876f07545eb2194c88f6043711a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mh",
+      "kind": "worldBroadcast",
+      "name": "Islas Marshall",
+      "version": "0.1.0",
+      "aliases": [
+        "MH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Islas Marshall.",
+      "catalogSha256": "fa3bf769b4144aae60860c84d45a26d6a25f4ee791d9ca817ff32c7c8f578ebb"
+    },
+    {
+      "id": "cuytv-plugin-mundo-um",
+      "kind": "worldBroadcast",
+      "name": "Islas menores alejadas de EE. UU.",
+      "version": "0.1.0",
+      "aliases": [
+        "UM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 11 emisoras de Islas menores alejadas de EE. UU..",
+      "catalogSha256": "57284e8751d2f24611467c2031945d2ac93db0647c8e32759727386781fa1be3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tc",
+      "kind": "worldBroadcast",
+      "name": "Islas Turcas y Caicos",
+      "version": "0.1.0",
+      "aliases": [
+        "TC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Islas Turcas y Caicos.",
+      "catalogSha256": "74abffe49b9f96667c0a94055212ce5b0dc1e41258bc9d43c714271e39364105"
+    },
+    {
+      "id": "cuytv-plugin-mundo-vg",
+      "kind": "worldBroadcast",
+      "name": "Islas Vírgenes Británicas",
+      "version": "0.1.0",
+      "aliases": [
+        "VG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 2 emisoras de Islas Vírgenes Británicas.",
+      "catalogSha256": "856d944de7db4b9dd5ee77419c60e0484f1e842a50c9b8279502b5737872cc55"
+    },
+    {
+      "id": "cuytv-plugin-mundo-vi",
+      "kind": "worldBroadcast",
+      "name": "Islas Vírgenes de EE. UU.",
+      "version": "0.1.0",
+      "aliases": [
+        "VI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 5 emisoras de Islas Vírgenes de EE. UU..",
+      "catalogSha256": "43a6a8b5a2e4707af27bbca19aca618fa100b30a5e9c0570cb517110591058d0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-il",
+      "kind": "worldBroadcast",
+      "name": "Israel",
+      "version": "0.1.0",
+      "aliases": [
+        "IL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "43 señales de TV y 142 emisoras de Israel.",
+      "catalogSha256": "610c92b04dbee47c04dac0b16d8de5f2cfa608f23ffb0981a4c20b6b3dd27ea9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-it",
+      "kind": "worldBroadcast",
+      "name": "Italia · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "IT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "265 señales de TV y 185 emisoras de Italia.",
+      "catalogSha256": "613f2295c7acd972a0bcc23655c3d85df9ce66a51a9b4f276a8b9533a8d09b33"
+    },
+    {
+      "id": "cuytv-plugin-mundo-it-2",
+      "kind": "worldBroadcast",
+      "name": "Italia · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "IT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 74 emisoras de Italia.",
+      "catalogSha256": "ac4b05b1865664e5244f32dd0c527e70143351a7e737e6a5c389c86819d36e13"
+    },
+    {
+      "id": "cuytv-plugin-mundo-jm",
+      "kind": "worldBroadcast",
+      "name": "Jamaica",
+      "version": "0.1.0",
+      "aliases": [
+        "JM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "9 señales de TV y 57 emisoras de Jamaica.",
+      "catalogSha256": "9effe491eaf58a7dd92e23c2af36f2e262eb2ebe259b7f924adadc8e6e16a0e4"
+    },
+    {
+      "id": "cuytv-plugin-mundo-jp",
+      "kind": "worldBroadcast",
+      "name": "Japón",
+      "version": "0.1.0",
+      "aliases": [
+        "JP",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 92 emisoras de Japón.",
+      "catalogSha256": "f72ba343ed608c45b7c0bda971c43638e52fa87975ccf6bd7ac314ef7351cf37"
+    },
+    {
+      "id": "cuytv-plugin-mundo-je",
+      "kind": "worldBroadcast",
+      "name": "Jersey",
+      "version": "0.1.0",
+      "aliases": [
+        "JE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Jersey.",
+      "catalogSha256": "3289d55bc8b1caec2241fb3badc14ef0eb93a6cd050e4ca2bd79e2a465b790ba"
+    },
+    {
+      "id": "cuytv-plugin-mundo-jo",
+      "kind": "worldBroadcast",
+      "name": "Jordania",
+      "version": "0.1.0",
+      "aliases": [
+        "JO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "14 señales de TV y 18 emisoras de Jordania.",
+      "catalogSha256": "1fd807e869df5b415682c94bf0034203d077a3bf84ecd5b4f4f0105cefbf5f7c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kz",
+      "kind": "worldBroadcast",
+      "name": "Kazajistán",
+      "version": "0.1.0",
+      "aliases": [
+        "KZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "30 señales de TV y 33 emisoras de Kazajistán.",
+      "catalogSha256": "c883b0a13bc4a0bbb40f8d5aa1e830b37a553f108b763405325fb698491e9e74"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ke",
+      "kind": "worldBroadcast",
+      "name": "Kenia",
+      "version": "0.1.0",
+      "aliases": [
+        "KE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "40 señales de TV y 121 emisoras de Kenia.",
+      "catalogSha256": "80260c2b2b9bd680bc5f000edc3e2db971bd9ebf6b47c1845b1a50386d6e633b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kg",
+      "kind": "worldBroadcast",
+      "name": "Kirguistán",
+      "version": "0.1.0",
+      "aliases": [
+        "KG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 8 emisoras de Kirguistán.",
+      "catalogSha256": "2ca3303c0c49fad9c51fc9c2be5e090d47b88f84eff845dfc1d848ca96c290f4"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ki",
+      "kind": "worldBroadcast",
+      "name": "Kiribati",
+      "version": "0.1.0",
+      "aliases": [
+        "KI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Kiribati.",
+      "catalogSha256": "4ebae58ec3d9a78ad1c6a3c440c32b8d2e25be29274c6436f493ac0dfda5c4ef"
+    },
+    {
+      "id": "cuytv-plugin-mundo-xk",
+      "kind": "worldBroadcast",
+      "name": "Kosovo",
+      "version": "0.1.0",
+      "aliases": [
+        "XK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "9 señales de TV y 5 emisoras de Kosovo.",
+      "catalogSha256": "21ffcd2998755ffa49703cbe59ecf23e679efc2d0a3c444637ed8cd3ec69f0cb"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kw",
+      "kind": "worldBroadcast",
+      "name": "Kuwait",
+      "version": "0.1.0",
+      "aliases": [
+        "KW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "14 señales de TV y 205 emisoras de Kuwait.",
+      "catalogSha256": "730ae51c0884730e19c8e0dca9f33c73ac5f6107fca2d6c2c561f504c02d98e0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-la",
+      "kind": "worldBroadcast",
+      "name": "Laos",
+      "version": "0.1.0",
+      "aliases": [
+        "LA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "9 señales de TV y 3 emisoras de Laos.",
+      "catalogSha256": "628369ec657ff4c032a59ec6ef6b04b4281752f56073158100c74942b7c3c2a1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ls",
+      "kind": "worldBroadcast",
+      "name": "Lesoto",
+      "version": "0.1.0",
+      "aliases": [
+        "LS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 3 emisoras de Lesoto.",
+      "catalogSha256": "92f8d935572e25bb40d43417309cbb40d5f53e02c9cb03ee93dbc09c030e9bc3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lv",
+      "kind": "worldBroadcast",
+      "name": "Letonia",
+      "version": "0.1.0",
+      "aliases": [
+        "LV",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 91 emisoras de Letonia.",
+      "catalogSha256": "50189b4632e6812db00b62dad97e6976d033740cc1cc3aa2734b695bf76eb2f6"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lb",
+      "kind": "worldBroadcast",
+      "name": "Líbano",
+      "version": "0.1.0",
+      "aliases": [
+        "LB",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "28 señales de TV y 98 emisoras de Líbano.",
+      "catalogSha256": "9f631f98cd11bc9a77439de9fc8028126c07dce57fd048487df11caf2a37a20c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lr",
+      "kind": "worldBroadcast",
+      "name": "Liberia",
+      "version": "0.1.0",
+      "aliases": [
+        "LR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 8 emisoras de Liberia.",
+      "catalogSha256": "037388b5ac6f3a57dd9284ebbc119592ffbe97fc423305594b93959e157bb50e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ly",
+      "kind": "worldBroadcast",
+      "name": "Libia",
+      "version": "0.1.0",
+      "aliases": [
+        "LY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 4 emisoras de Libia.",
+      "catalogSha256": "cc14f6a07cf9058421acaaae172b0b5f3d7bb3f90a0a6c090cce1bec7e5f7770"
+    },
+    {
+      "id": "cuytv-plugin-mundo-li",
+      "kind": "worldBroadcast",
+      "name": "Liechtenstein",
+      "version": "0.1.0",
+      "aliases": [
+        "LI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 6 emisoras de Liechtenstein.",
+      "catalogSha256": "bc0941e9243a25b7639d44a26bafc506bc243ab449eea3cc64811ffc8e0ed4e0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lt",
+      "kind": "worldBroadcast",
+      "name": "Lituania",
+      "version": "0.1.0",
+      "aliases": [
+        "LT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 77 emisoras de Lituania.",
+      "catalogSha256": "17b4d9adac27a715be3add593302e5f9150e515450ee53e22d776c504237d888"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lu",
+      "kind": "worldBroadcast",
+      "name": "Luxemburgo",
+      "version": "0.1.0",
+      "aliases": [
+        "LU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "11 señales de TV y 32 emisoras de Luxemburgo.",
+      "catalogSha256": "247fca03dc01e3219d5380b0cbfabf50cb07283cd237832d8017bf4d80841615"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mk",
+      "kind": "worldBroadcast",
+      "name": "Macedonia del Norte",
+      "version": "0.1.0",
+      "aliases": [
+        "MK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "23 señales de TV y 31 emisoras de Macedonia del Norte.",
+      "catalogSha256": "8d5d38ba1f5e6265a6763b552258abe7fe3c4603c074d12c31efbd82a975d8ed"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mg",
+      "kind": "worldBroadcast",
+      "name": "Madagascar",
+      "version": "0.1.0",
+      "aliases": [
+        "MG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 21 emisoras de Madagascar.",
+      "catalogSha256": "8358a52e5c6c3ad211d464754e2b919dc935b9983f04436f02414b9bc01bd3b2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-my",
+      "kind": "worldBroadcast",
+      "name": "Malasia",
+      "version": "0.1.0",
+      "aliases": [
+        "MY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 58 emisoras de Malasia.",
+      "catalogSha256": "735d7d71824b432f44975d20da2ffb27dba6f727daa3c6fdc77c511a25197df3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mw",
+      "kind": "worldBroadcast",
+      "name": "Malaui",
+      "version": "0.1.0",
+      "aliases": [
+        "MW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 53 emisoras de Malaui.",
+      "catalogSha256": "7c9645174e4426ea7a499ba4aff8848f95ce1fda70ecb79f81dbd5516eec8a1b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mv",
+      "kind": "worldBroadcast",
+      "name": "Maldivas",
+      "version": "0.1.0",
+      "aliases": [
+        "MV",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "14 señales de TV y 4 emisoras de Maldivas.",
+      "catalogSha256": "24ca599ad78612e11677c03f9b052d855438b0b9ca4f79ffa4126ef9d8e8a432"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ml",
+      "kind": "worldBroadcast",
+      "name": "Mali",
+      "version": "0.1.0",
+      "aliases": [
+        "ML",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 21 emisoras de Mali.",
+      "catalogSha256": "70a1fffc9d9977a28557b89d31c2ecd48cd0c117ae8881230f922038dc7d6188"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mt",
+      "kind": "worldBroadcast",
+      "name": "Malta",
+      "version": "0.1.0",
+      "aliases": [
+        "MT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 23 emisoras de Malta.",
+      "catalogSha256": "014c2b5beb8e944a08abb7571bcdcb228d4f9a194840b6e3c821a78ff3b91e9d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ma",
+      "kind": "worldBroadcast",
+      "name": "Marruecos",
+      "version": "0.1.0",
+      "aliases": [
+        "MA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "11 señales de TV y 58 emisoras de Marruecos.",
+      "catalogSha256": "144a0ad5cd47d59917f94784a241f32e784d45163fb65ccbf90221216f6f5d36"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mq",
+      "kind": "worldBroadcast",
+      "name": "Martinica",
+      "version": "0.1.0",
+      "aliases": [
+        "MQ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 22 emisoras de Martinica.",
+      "catalogSha256": "b015c504d395072db5ae19471dd86015dedc9adaec4886b36dd1f40d85fd606e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mu",
+      "kind": "worldBroadcast",
+      "name": "Mauricio",
+      "version": "0.1.0",
+      "aliases": [
+        "MU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 10 emisoras de Mauricio.",
+      "catalogSha256": "b67abe15391b241729d6c65a2d2cc31278188c846f4bd2ad27a9360ff915a2ce"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mr",
+      "kind": "worldBroadcast",
+      "name": "Mauritania",
+      "version": "0.1.0",
+      "aliases": [
+        "MR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 1 emisoras de Mauritania.",
+      "catalogSha256": "c61b375db4cf5be5244d9c64fbf1cc8e230c73235b1bd57f53a30d1435d34c8b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-yt",
+      "kind": "worldBroadcast",
+      "name": "Mayotte",
+      "version": "0.1.0",
+      "aliases": [
+        "YT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Mayotte.",
+      "catalogSha256": "95eeefc0f248d24f54df4df0bba50696e7a422be79f2f0673f5a054b81deaab0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mx",
+      "kind": "worldBroadcast",
+      "name": "México · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "MX",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "155 señales de TV y 295 emisoras de México.",
+      "catalogSha256": "188c71a372e6a17b172e88c1ec35438584696aeeac419a243b5c1ed5c88300f9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mx-2",
+      "kind": "worldBroadcast",
+      "name": "México · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "MX",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 147 emisoras de México.",
+      "catalogSha256": "5f2eb2c1e7f8c0ab559c470d9bb9aeab451e2b1bae8d9c56758db3a75c211fa2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-md",
+      "kind": "worldBroadcast",
+      "name": "Moldavia",
+      "version": "0.1.0",
+      "aliases": [
+        "MD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "22 señales de TV y 85 emisoras de Moldavia.",
+      "catalogSha256": "8d9f6b0f54206f83ca146c81fa77f262ded4d1932265f3d90fb192534da3ee90"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mc",
+      "kind": "worldBroadcast",
+      "name": "Mónaco",
+      "version": "0.1.0",
+      "aliases": [
+        "MC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 14 emisoras de Mónaco.",
+      "catalogSha256": "0f645bfda7e1fb98979541a8beed55d3dfab6da6cb7883bb57f3cabf6edee8b3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mn",
+      "kind": "worldBroadcast",
+      "name": "Mongolia",
+      "version": "0.1.0",
+      "aliases": [
+        "MN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "5 señales de TV y 7 emisoras de Mongolia.",
+      "catalogSha256": "d1180938f3f2ecca48f3dfac24cbe91aef62089e609f3bd20e16aff0d7441c90"
+    },
+    {
+      "id": "cuytv-plugin-mundo-me",
+      "kind": "worldBroadcast",
+      "name": "Montenegro",
+      "version": "0.1.0",
+      "aliases": [
+        "ME",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "5 señales de TV y 39 emisoras de Montenegro.",
+      "catalogSha256": "a2d9a25cbd6b145c250f92164d14cfbacc68ee2f8c29472eb29dff228faf396e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ms",
+      "kind": "worldBroadcast",
+      "name": "Montserrat",
+      "version": "0.1.0",
+      "aliases": [
+        "MS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Montserrat.",
+      "catalogSha256": "60d9aec592021d25d8c3e86a326810ed3e6f9ceb1cc2c909ac417cb53f5fec3f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mz",
+      "kind": "worldBroadcast",
+      "name": "Mozambique",
+      "version": "0.1.0",
+      "aliases": [
+        "MZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 11 emisoras de Mozambique.",
+      "catalogSha256": "84daa7dc4c1e482ab8355b75162016c264848625d56ba024645f548978f9fa96"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mm",
+      "kind": "worldBroadcast",
+      "name": "Myanmar (Birmania)",
+      "version": "0.1.0",
+      "aliases": [
+        "MM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 6 emisoras de Myanmar (Birmania).",
+      "catalogSha256": "fe3279c6691b59a54035d9c300b03609161081d824e4c7b508d096deae118573"
+    },
+    {
+      "id": "cuytv-plugin-mundo-un",
+      "kind": "worldBroadcast",
+      "name": "Naciones Unidas",
+      "version": "0.1.0",
+      "aliases": [
+        "UN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Naciones Unidas.",
+      "catalogSha256": "f7c0aa7d11dbd911e01c66365f4396a668396769b0e058f915e8de775146ede5"
+    },
+    {
+      "id": "cuytv-plugin-mundo-na",
+      "kind": "worldBroadcast",
+      "name": "Namibia",
+      "version": "0.1.0",
+      "aliases": [
+        "NA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 16 emisoras de Namibia.",
+      "catalogSha256": "86bcf4df29c4613455f56fa56322b286ca176b6c5e8271cef7dded221e22c077"
+    },
+    {
+      "id": "cuytv-plugin-mundo-nr",
+      "kind": "worldBroadcast",
+      "name": "Nauru",
+      "version": "0.1.0",
+      "aliases": [
+        "NR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Nauru.",
+      "catalogSha256": "7e746c50df787585f36becc586de1be9f0dd8fb423e0d8f663886a65913fc04f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-np",
+      "kind": "worldBroadcast",
+      "name": "Nepal",
+      "version": "0.1.0",
+      "aliases": [
+        "NP",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "11 señales de TV y 150 emisoras de Nepal.",
+      "catalogSha256": "ed7ff010095e61dcffe7759b975a06c9db326fd89d24c4754f630f32e9eecb59"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ni",
+      "kind": "worldBroadcast",
+      "name": "Nicaragua",
+      "version": "0.1.0",
+      "aliases": [
+        "NI",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "14 señales de TV y 66 emisoras de Nicaragua.",
+      "catalogSha256": "9b991c4c76b6e69ee31a701aa20e1999c16ca1811f77204320086d6c70653346"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ne",
+      "kind": "worldBroadcast",
+      "name": "Níger",
+      "version": "0.1.0",
+      "aliases": [
+        "NE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 2 emisoras de Níger.",
+      "catalogSha256": "b8770b787e540451fe2660cd21d0cb1b8fc31d2663535f5f6ccb538fce70a758"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ng",
+      "kind": "worldBroadcast",
+      "name": "Nigeria",
+      "version": "0.1.0",
+      "aliases": [
+        "NG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "59 señales de TV y 97 emisoras de Nigeria.",
+      "catalogSha256": "234fc37471c0bd5db8ee99323a64c8bf2b06237cb548805509dd754ffceeff53"
+    },
+    {
+      "id": "cuytv-plugin-mundo-no",
+      "kind": "worldBroadcast",
+      "name": "Noruega",
+      "version": "0.1.0",
+      "aliases": [
+        "NO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "19 señales de TV y 167 emisoras de Noruega.",
+      "catalogSha256": "80163dd4f0d6e0f6a3d063c35133d5686dd1afd9e316b285930fb4d69a1a972d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-nc",
+      "kind": "worldBroadcast",
+      "name": "Nueva Caledonia",
+      "version": "0.1.0",
+      "aliases": [
+        "NC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Nueva Caledonia.",
+      "catalogSha256": "ad50cc9b28c95b8a9b8fb1ad0dce7fe1aeb17bd207aac90688bd8a2a578fcc94"
+    },
+    {
+      "id": "cuytv-plugin-mundo-nz",
+      "kind": "worldBroadcast",
+      "name": "Nueva Zelanda",
+      "version": "0.1.0",
+      "aliases": [
+        "NZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "14 señales de TV y 154 emisoras de Nueva Zelanda.",
+      "catalogSha256": "08759ae419b9b6a638753777eca6d010362db786e9f1e4c10bcc1add89cde4e7"
+    },
+    {
+      "id": "cuytv-plugin-mundo-om",
+      "kind": "worldBroadcast",
+      "name": "Omán",
+      "version": "0.1.0",
+      "aliases": [
+        "OM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 6 emisoras de Omán.",
+      "catalogSha256": "b7177fe30f81f8d74b2ed535772f2edf66dc1a8fa2413a23b65a51194b524c32"
+    },
+    {
+      "id": "cuytv-plugin-mundo-nl",
+      "kind": "worldBroadcast",
+      "name": "Países Bajos · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "NL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "158 señales de TV y 292 emisoras de Países Bajos.",
+      "catalogSha256": "0d5be12a47d87b8bee03ff6489b88423d1473d27a1d68d95d2e36bcc48280f56"
+    },
+    {
+      "id": "cuytv-plugin-mundo-nl-2",
+      "kind": "worldBroadcast",
+      "name": "Países Bajos · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "NL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 40 emisoras de Países Bajos.",
+      "catalogSha256": "a29ee43ab4bc19312425d424ca46bc5dbeea57c053bae5d36b20676472ca8ad3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pk",
+      "kind": "worldBroadcast",
+      "name": "Pakistán",
+      "version": "0.1.0",
+      "aliases": [
+        "PK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "71 señales de TV y 55 emisoras de Pakistán.",
+      "catalogSha256": "df0316597a658f72f87df9900f27e0ee754e438a4302645f78b981339b365a37"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pw",
+      "kind": "worldBroadcast",
+      "name": "Palaos",
+      "version": "0.1.0",
+      "aliases": [
+        "PW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Palaos.",
+      "catalogSha256": "486e9461b5ea3cd71c5da1f707722f83657123f0940a1674c76890e36b13d1a9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pa",
+      "kind": "worldBroadcast",
+      "name": "Panamá",
+      "version": "0.1.0",
+      "aliases": [
+        "PA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "20 señales de TV y 66 emisoras de Panamá.",
+      "catalogSha256": "65236edde12c73bf9a5e98b8c21703721df4c054da650fa7fb5be072db9e1784"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pg",
+      "kind": "worldBroadcast",
+      "name": "Papúa Nueva Guinea",
+      "version": "0.1.0",
+      "aliases": [
+        "PG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 2 emisoras de Papúa Nueva Guinea.",
+      "catalogSha256": "e42583bfc2e3e506f117a8a85cbe18f6b869fd92caba6b84cd329b3c4af75050"
+    },
+    {
+      "id": "cuytv-plugin-mundo-py",
+      "kind": "worldBroadcast",
+      "name": "Paraguay",
+      "version": "0.1.0",
+      "aliases": [
+        "PY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "48 señales de TV y 93 emisoras de Paraguay.",
+      "catalogSha256": "e4f9c66b4a2e9b1d67fa43ad2b99a3257f01c59d4069abb22984d9cbb0d82177"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pe",
+      "kind": "worldBroadcast",
+      "name": "Perú · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "PE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "195 señales de TV y 255 emisoras de Perú.",
+      "catalogSha256": "15415f6daebc4423162840497b3bcc2c589ae2e2adb87b242c1f45b417cc7480"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pe-2",
+      "kind": "worldBroadcast",
+      "name": "Perú · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "PE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 201 emisoras de Perú.",
+      "catalogSha256": "97767f5cf1920d23343adaeb890dd0daad17e6c412114f6f0ce6faaa991439c2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pf",
+      "kind": "worldBroadcast",
+      "name": "Polinesia Francesa",
+      "version": "0.1.0",
+      "aliases": [
+        "PF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Polinesia Francesa.",
+      "catalogSha256": "30ea39be6e195d1bc330661bfb2d94c69c06989490c8e698cc69cbf1b61fdfb0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pl",
+      "kind": "worldBroadcast",
+      "name": "Polonia",
+      "version": "0.1.0",
+      "aliases": [
+        "PL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "83 señales de TV y 266 emisoras de Polonia.",
+      "catalogSha256": "27037b6b366d3961d8cd0d5be2c03e2ceb17f5ae1835b536117b74ca77d1d604"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pt",
+      "kind": "worldBroadcast",
+      "name": "Portugal",
+      "version": "0.1.0",
+      "aliases": [
+        "PT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "36 señales de TV y 316 emisoras de Portugal.",
+      "catalogSha256": "9f48f42a6a3a9657eb312cd4d84509ba776c621f5dd7c6a995ee5bc734e38136"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pr",
+      "kind": "worldBroadcast",
+      "name": "Puerto Rico",
+      "version": "0.1.0",
+      "aliases": [
+        "PR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "30 señales de TV y 33 emisoras de Puerto Rico.",
+      "catalogSha256": "d9194b64cd564602c7698610eaf4b7a8f386c07d7aeba192729616fd8288658a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-hk",
+      "kind": "worldBroadcast",
+      "name": "RAE de Hong Kong (China)",
+      "version": "0.1.0",
+      "aliases": [
+        "HK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 38 emisoras de RAE de Hong Kong (China).",
+      "catalogSha256": "767588b3b8471fc045fe114fff7a33948d59bdb5acbac83660480ca65af83d84"
+    },
+    {
+      "id": "cuytv-plugin-mundo-mo",
+      "kind": "worldBroadcast",
+      "name": "RAE de Macao (China)",
+      "version": "0.1.0",
+      "aliases": [
+        "MO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "7 señales de TV y 11 emisoras de RAE de Macao (China).",
+      "catalogSha256": "4ac638a13b6b84c44938730f1800e1efadbc17cad9d8efb8224bac36c27a54a6"
+    },
+    {
+      "id": "cuytv-plugin-mundo-uk",
+      "kind": "worldBroadcast",
+      "name": "Reino Unido",
+      "version": "0.1.0",
+      "aliases": [
+        "UK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "333 señales de TV y 0 emisoras de Reino Unido.",
+      "catalogSha256": "533a3d31c5038a1add3f2771d7e1dc29981306d7aeb9972270a528ebefcfb5a1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-gb",
+      "kind": "worldBroadcast",
+      "name": "Reino Unido",
+      "version": "0.1.0",
+      "aliases": [
+        "GB",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 267 emisoras de Reino Unido.",
+      "catalogSha256": "f6f4869ce9d115b8c8dbb18a1ed8a06cd623f6b95e382ff588053a4b35bc8635"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cf",
+      "kind": "worldBroadcast",
+      "name": "República Centroafricana",
+      "version": "0.1.0",
+      "aliases": [
+        "CF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de República Centroafricana.",
+      "catalogSha256": "ba2729c013d719c844c6b509760b9745bc31228e5700f08e38b262972cd5b979"
+    },
+    {
+      "id": "cuytv-plugin-mundo-cd",
+      "kind": "worldBroadcast",
+      "name": "República Democrática del Congo",
+      "version": "0.1.0",
+      "aliases": [
+        "CD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 19 emisoras de República Democrática del Congo.",
+      "catalogSha256": "bef8d31076e9331ca8806d5a91404c2fe9eafd5d6f8fe7f562fd3e1a0faac566"
+    },
+    {
+      "id": "cuytv-plugin-mundo-do",
+      "kind": "worldBroadcast",
+      "name": "República Dominicana",
+      "version": "0.1.0",
+      "aliases": [
+        "DO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "245 señales de TV y 123 emisoras de República Dominicana.",
+      "catalogSha256": "871a824cd3e0ad3efdfdea4e6f4b7622a1997dbb62ed13f0d8d2c39acb8e8713"
+    },
+    {
+      "id": "cuytv-plugin-mundo-re",
+      "kind": "worldBroadcast",
+      "name": "Reunión",
+      "version": "0.1.0",
+      "aliases": [
+        "RE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 41 emisoras de Reunión.",
+      "catalogSha256": "2ba3c9fde82125ff414ea8f2d698cd6f648cec256b6ddc27b60fb441f6098ec2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-rw",
+      "kind": "worldBroadcast",
+      "name": "Ruanda",
+      "version": "0.1.0",
+      "aliases": [
+        "RW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 15 emisoras de Ruanda.",
+      "catalogSha256": "92e66fc605c7aa3964ecfafd6b2319d638842f949da40bbc4ef282730f247251"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ro",
+      "kind": "worldBroadcast",
+      "name": "Rumanía · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "RO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "156 señales de TV y 294 emisoras de Rumanía.",
+      "catalogSha256": "8af85c353d82c03967c96c07c5cc8991652b000a32c7ccb990b27d0d1c87582b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ro-2",
+      "kind": "worldBroadcast",
+      "name": "Rumanía · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "RO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 64 emisoras de Rumanía.",
+      "catalogSha256": "24f4e01692cdf0d21523819e79beb16644f3db83f512935a45762cd63874cb6d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ru",
+      "kind": "worldBroadcast",
+      "name": "Rusia · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "RU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "450 señales de TV y 0 emisoras de Rusia.",
+      "catalogSha256": "ff1859a93073dd66c11fc83385b7a62b42ecf4d41391187c7e9964b680ea6e58"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ru-2",
+      "kind": "worldBroadcast",
+      "name": "Rusia · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "RU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "56 señales de TV y 275 emisoras de Rusia.",
+      "catalogSha256": "1465170c93033ad2549382fa2f6c65cb3bc77ee6bc22308fe38f3b44f65f7130"
+    },
+    {
+      "id": "cuytv-plugin-mundo-eh",
+      "kind": "worldBroadcast",
+      "name": "Sáhara Occidental",
+      "version": "0.1.0",
+      "aliases": [
+        "EH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 0 emisoras de Sáhara Occidental.",
+      "catalogSha256": "348788fe14df0dbff8bb0c9f040a6ac180b581ce48307a158b278cc1f623178f"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ws",
+      "kind": "worldBroadcast",
+      "name": "Samoa",
+      "version": "0.1.0",
+      "aliases": [
+        "WS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 2 emisoras de Samoa.",
+      "catalogSha256": "b9cee09840d0b7fb1f0863fbbe4511f856561bf82294cff90ece4c96bd9a0512"
+    },
+    {
+      "id": "cuytv-plugin-mundo-as",
+      "kind": "worldBroadcast",
+      "name": "Samoa Americana",
+      "version": "0.1.0",
+      "aliases": [
+        "AS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 6 emisoras de Samoa Americana.",
+      "catalogSha256": "267514eeaeaee58e1e7c5c8f0e50b81f838b4fe44510d1efebb987dcb1e7f25d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-kn",
+      "kind": "worldBroadcast",
+      "name": "San Cristóbal y Nieves",
+      "version": "0.1.0",
+      "aliases": [
+        "KN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 0 emisoras de San Cristóbal y Nieves.",
+      "catalogSha256": "67ffab9e4dbeb6a77dd1429a8b18b485e00b75db0b12715735236ce93bde68e7"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sm",
+      "kind": "worldBroadcast",
+      "name": "San Marino",
+      "version": "0.1.0",
+      "aliases": [
+        "SM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 2 emisoras de San Marino.",
+      "catalogSha256": "f06db04ca2d35f99cdac498e2142c20273ac6c352a3b67b74ea7788ed0c3fcd0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-pm",
+      "kind": "worldBroadcast",
+      "name": "San Pedro y Miquelón",
+      "version": "0.1.0",
+      "aliases": [
+        "PM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de San Pedro y Miquelón.",
+      "catalogSha256": "999c022f98066aa51874b2a143f02def50d3787057bf0603cd214cb88c7d031c"
+    },
+    {
+      "id": "cuytv-plugin-mundo-vc",
+      "kind": "worldBroadcast",
+      "name": "San Vicente y las Granadinas",
+      "version": "0.1.0",
+      "aliases": [
+        "VC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 8 emisoras de San Vicente y las Granadinas.",
+      "catalogSha256": "d71a17c128924e5929143c120d0f22986143206d94e429d4548ef5edb2517073"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sh",
+      "kind": "worldBroadcast",
+      "name": "Santa Elena",
+      "version": "0.1.0",
+      "aliases": [
+        "SH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Santa Elena.",
+      "catalogSha256": "2ba88bae8cecc6f1a098b63bd9b63f5f1fc41d47e987d43cd56128bd276bf7d0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lc",
+      "kind": "worldBroadcast",
+      "name": "Santa Lucía",
+      "version": "0.1.0",
+      "aliases": [
+        "LC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 6 emisoras de Santa Lucía.",
+      "catalogSha256": "53054fb1938089f6d9d5a57b22360f0c2a1def08c96149e4018b23499d5baae1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sn",
+      "kind": "worldBroadcast",
+      "name": "Senegal",
+      "version": "0.1.0",
+      "aliases": [
+        "SN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 54 emisoras de Senegal.",
+      "catalogSha256": "330819c5f35c8d05990b34b40848637da74d234b606d1907e7c6af517b6370f4"
+    },
+    {
+      "id": "cuytv-plugin-mundo-rs",
+      "kind": "worldBroadcast",
+      "name": "Serbia",
+      "version": "0.1.0",
+      "aliases": [
+        "RS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "25 señales de TV y 239 emisoras de Serbia.",
+      "catalogSha256": "5e5f449ed5c8bc6837843f56dcdb7e43f8cdd30615dadafadb6a84b03509774d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sc",
+      "kind": "worldBroadcast",
+      "name": "Seychelles",
+      "version": "0.1.0",
+      "aliases": [
+        "SC",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Seychelles.",
+      "catalogSha256": "d47da1e7830cb3a38fd23c1120d6b3f34424a17d1e67de67067cf9f94a5e993a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sl",
+      "kind": "worldBroadcast",
+      "name": "Sierra Leona",
+      "version": "0.1.0",
+      "aliases": [
+        "SL",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 1 emisoras de Sierra Leona.",
+      "catalogSha256": "3a7edff973c89d8b533659f9d2c9224b8225ecbced6aa7e6c562cb69579b508e"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sg",
+      "kind": "worldBroadcast",
+      "name": "Singapur",
+      "version": "0.1.0",
+      "aliases": [
+        "SG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "19 señales de TV y 39 emisoras de Singapur.",
+      "catalogSha256": "c32ecf6bdc703b77425fc8c0f20edc1de14f61c5bd6d8fed85684fc0f47b96f1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sx",
+      "kind": "worldBroadcast",
+      "name": "Sint Maarten",
+      "version": "0.1.0",
+      "aliases": [
+        "SX",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 1 emisoras de Sint Maarten.",
+      "catalogSha256": "b6d883ab49da7bed6209b474894d9efebf2b49d89074741362e8b60e7cc251ef"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sy",
+      "kind": "worldBroadcast",
+      "name": "Siria",
+      "version": "0.1.0",
+      "aliases": [
+        "SY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "13 señales de TV y 16 emisoras de Siria.",
+      "catalogSha256": "04ded28484467d81f7cda650b5949735f8d550f3547461fa6bf9c990294fc9d0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-so",
+      "kind": "worldBroadcast",
+      "name": "Somalia",
+      "version": "0.1.0",
+      "aliases": [
+        "SO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 4 emisoras de Somalia.",
+      "catalogSha256": "1bc1b74da84a880b340072b7956d4e2e4d716225f382e694d6eceb055e11edac"
+    },
+    {
+      "id": "cuytv-plugin-mundo-lk",
+      "kind": "worldBroadcast",
+      "name": "Sri Lanka",
+      "version": "0.1.0",
+      "aliases": [
+        "LK",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "26 señales de TV y 43 emisoras de Sri Lanka.",
+      "catalogSha256": "a6c91f75d76e2935551ff677773235d202647f42500576e43c1dac948cf078bd"
+    },
+    {
+      "id": "cuytv-plugin-mundo-za",
+      "kind": "worldBroadcast",
+      "name": "Sudáfrica",
+      "version": "0.1.0",
+      "aliases": [
+        "ZA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "31 señales de TV y 168 emisoras de Sudáfrica.",
+      "catalogSha256": "4a72bbb16720517b5d673193baa725d96ad28acb11e7dc230c35aa99fe715651"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sd",
+      "kind": "worldBroadcast",
+      "name": "Sudán",
+      "version": "0.1.0",
+      "aliases": [
+        "SD",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "3 señales de TV y 16 emisoras de Sudán.",
+      "catalogSha256": "6f286a3adf9c8a5e3a2c280dec04dbd65408dd704b7ea7605a299767b526f8ca"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ss",
+      "kind": "worldBroadcast",
+      "name": "Sudán del Sur",
+      "version": "0.1.0",
+      "aliases": [
+        "SS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Sudán del Sur.",
+      "catalogSha256": "864d06f1f81a99f3113121df2a85b6bdc9c3bdf7f6fc9a0c81ba7d3db51b804a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-se",
+      "kind": "worldBroadcast",
+      "name": "Suecia",
+      "version": "0.1.0",
+      "aliases": [
+        "SE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "265 señales de TV y 165 emisoras de Suecia.",
+      "catalogSha256": "e36cdfd8759fec3d7e3b0be272495db07186ffb747b8239d500a4d863eea4543"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ch",
+      "kind": "worldBroadcast",
+      "name": "Suiza",
+      "version": "0.1.0",
+      "aliases": [
+        "CH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "37 señales de TV y 252 emisoras de Suiza.",
+      "catalogSha256": "93984dffd76ddaf44065c4e2d0361865eb1ac15f369f8c526385387122d46ad5"
+    },
+    {
+      "id": "cuytv-plugin-mundo-sr",
+      "kind": "worldBroadcast",
+      "name": "Surinam",
+      "version": "0.1.0",
+      "aliases": [
+        "SR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "2 señales de TV y 25 emisoras de Surinam.",
+      "catalogSha256": "822e64bad93daadf18932c4c91e69fb956877082da0ac61cd4eeeed0cf739365"
+    },
+    {
+      "id": "cuytv-plugin-mundo-th",
+      "kind": "worldBroadcast",
+      "name": "Tailandia",
+      "version": "0.1.0",
+      "aliases": [
+        "TH",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "79 señales de TV y 80 emisoras de Tailandia.",
+      "catalogSha256": "79815a03882aed7ab7674fbf1bd83f7f26d3df962072e1567a6cfda1ee0aca6b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tw",
+      "kind": "worldBroadcast",
+      "name": "Taiwán",
+      "version": "0.1.0",
+      "aliases": [
+        "TW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "12 señales de TV y 62 emisoras de Taiwán.",
+      "catalogSha256": "effc0b6bf463469d3c9e1a1e07154437642123717874c17653f79a001863f5e9"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tz",
+      "kind": "worldBroadcast",
+      "name": "Tanzania",
+      "version": "0.1.0",
+      "aliases": [
+        "TZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "8 señales de TV y 69 emisoras de Tanzania.",
+      "catalogSha256": "db6ffc82dde44f7e3097e14b211f7dd304a93fa152a3c317d489ae95191356c2"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tj",
+      "kind": "worldBroadcast",
+      "name": "Tayikistán",
+      "version": "0.1.0",
+      "aliases": [
+        "TJ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "14 señales de TV y 5 emisoras de Tayikistán.",
+      "catalogSha256": "8e2d03e1cdfa94fa4bff9d847128bb310dc9e9eaa238c98d8488386b05bfa3e0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-io",
+      "kind": "worldBroadcast",
+      "name": "Territorio Británico del Océano Índico",
+      "version": "0.1.0",
+      "aliases": [
+        "IO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 2 emisoras de Territorio Británico del Océano Índico.",
+      "catalogSha256": "f8bd9738797cfb913ef9b1c583ab154c93523b9d5d85b5359c90092e3d6492f7"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tf",
+      "kind": "worldBroadcast",
+      "name": "Territorios Australes Franceses",
+      "version": "0.1.0",
+      "aliases": [
+        "TF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Territorios Australes Franceses.",
+      "catalogSha256": "c646dd2fc0ac729807b6ba5789e0572fc36cc5d15c1c9184ae1ec3a429d10fbc"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ps",
+      "kind": "worldBroadcast",
+      "name": "Territorios Palestinos",
+      "version": "0.1.0",
+      "aliases": [
+        "PS",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "15 señales de TV y 6 emisoras de Territorios Palestinos.",
+      "catalogSha256": "800d7b3dbc0ef4de7da86c4d07c941477bbd978214113e212cddcb27a1377ce6"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tg",
+      "kind": "worldBroadcast",
+      "name": "Togo",
+      "version": "0.1.0",
+      "aliases": [
+        "TG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "10 señales de TV y 12 emisoras de Togo.",
+      "catalogSha256": "0303f15fa7cc67389f52beb5b8be8941dc3d6f4998b4b097062f624fda9dd0c0"
+    },
+    {
+      "id": "cuytv-plugin-mundo-to",
+      "kind": "worldBroadcast",
+      "name": "Tonga",
+      "version": "0.1.0",
+      "aliases": [
+        "TO",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 3 emisoras de Tonga.",
+      "catalogSha256": "83e1874dd7068a591199ad889a85f1d42659c182f302452a8422ec465d9192d8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tt",
+      "kind": "worldBroadcast",
+      "name": "Trinidad y Tobago",
+      "version": "0.1.0",
+      "aliases": [
+        "TT",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "8 señales de TV y 16 emisoras de Trinidad y Tobago.",
+      "catalogSha256": "89aa8a2a7f674a6249f5cf1ef72ff71c558e4dd41f2c362603da8e502f803e9a"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tn",
+      "kind": "worldBroadcast",
+      "name": "Túnez",
+      "version": "0.1.0",
+      "aliases": [
+        "TN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 44 emisoras de Túnez.",
+      "catalogSha256": "61b3f6c4363643e877a071b3fa9fce6aa8afce0be5c2f96f226731fef7d2c7e3"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tm",
+      "kind": "worldBroadcast",
+      "name": "Turkmenistán",
+      "version": "0.1.0",
+      "aliases": [
+        "TM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "16 señales de TV y 1 emisoras de Turkmenistán.",
+      "catalogSha256": "614e4e2804b143c52315b5dd88b670aee8d116312f80b1d8b1b96565ff6bb4c4"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tr",
+      "kind": "worldBroadcast",
+      "name": "Turquía · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "TR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "191 señales de TV y 259 emisoras de Turquía.",
+      "catalogSha256": "cd52a52d10a96c9363b9ecac4738ef34bd1213817c84b00b05fb3962334de211"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tr-2",
+      "kind": "worldBroadcast",
+      "name": "Turquía · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "TR",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 84 emisoras de Turquía.",
+      "catalogSha256": "e9bf7959b2ef33e5b627e79644ffa737def49e3e18b37a8a5f1df8fe3e809ff8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-tv",
+      "kind": "worldBroadcast",
+      "name": "Tuvalu",
+      "version": "0.1.0",
+      "aliases": [
+        "TV",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Tuvalu.",
+      "catalogSha256": "927a2bf2f6ee158f273d5f2328adf30c48be0a826b3573b9e326feb6afaa1712"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ua",
+      "kind": "worldBroadcast",
+      "name": "Ucrania",
+      "version": "0.1.0",
+      "aliases": [
+        "UA",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "82 señales de TV y 208 emisoras de Ucrania.",
+      "catalogSha256": "934c01ccac7ed57d9ea77c9f141c45e794c005ebf71f7d7cb2e9c1344eeb0f50"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ug",
+      "kind": "worldBroadcast",
+      "name": "Uganda",
+      "version": "0.1.0",
+      "aliases": [
+        "UG",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "28 señales de TV y 118 emisoras de Uganda.",
+      "catalogSha256": "9c8f6ef1f92edb04f7f33df327e160cdba8926bd33a04e1ba7c4d58f817fd217"
+    },
+    {
+      "id": "cuytv-plugin-mundo-uy",
+      "kind": "worldBroadcast",
+      "name": "Uruguay",
+      "version": "0.1.0",
+      "aliases": [
+        "UY",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "6 señales de TV y 140 emisoras de Uruguay.",
+      "catalogSha256": "2bf65f91db8c62dc4fc2deacfee0158404731b12a7ed0b91adaa8c650935fcb1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-uz",
+      "kind": "worldBroadcast",
+      "name": "Uzbekistán",
+      "version": "0.1.0",
+      "aliases": [
+        "UZ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "5 señales de TV y 5 emisoras de Uzbekistán.",
+      "catalogSha256": "f6d66b00c7441a3b81685e8d473b22e547fb4880d56901504f72edf8c31fa815"
+    },
+    {
+      "id": "cuytv-plugin-mundo-vu",
+      "kind": "worldBroadcast",
+      "name": "Vanuatu",
+      "version": "0.1.0",
+      "aliases": [
+        "VU",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 4 emisoras de Vanuatu.",
+      "catalogSha256": "5df5e3d3e506c0aa53acad86b2b3e3a62d84b9983a29413110d95046ab06e2c8"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ve",
+      "kind": "worldBroadcast",
+      "name": "Venezuela · 1",
+      "version": "0.1.0",
+      "aliases": [
+        "VE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "79 señales de TV y 371 emisoras de Venezuela.",
+      "catalogSha256": "597755c4205bbace9c67d99a88671f05038114122ed3d027e7f95b60395b430b"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ve-2",
+      "kind": "worldBroadcast",
+      "name": "Venezuela · 2",
+      "version": "0.1.0",
+      "aliases": [
+        "VE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 77 emisoras de Venezuela.",
+      "catalogSha256": "dbf86babff8d2c247756b671a824fb014f6bd1c1f30d57d038d7c64914a9d705"
+    },
+    {
+      "id": "cuytv-plugin-mundo-vn",
+      "kind": "worldBroadcast",
+      "name": "Vietnam",
+      "version": "0.1.0",
+      "aliases": [
+        "VN",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "119 señales de TV y 16 emisoras de Vietnam.",
+      "catalogSha256": "bfdab28de1dcfb1dbff305e1fbd9e95dcdfc99626fc191248a2671e3f26ec66d"
+    },
+    {
+      "id": "cuytv-plugin-mundo-wf",
+      "kind": "worldBroadcast",
+      "name": "Wallis y Futuna",
+      "version": "0.1.0",
+      "aliases": [
+        "WF",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Wallis y Futuna.",
+      "catalogSha256": "85434b16aa9de2d8504fe57e6a51dc0099b84a2e185ff8c0719846e42d3a5528"
+    },
+    {
+      "id": "cuytv-plugin-mundo-ye",
+      "kind": "worldBroadcast",
+      "name": "Yemen",
+      "version": "0.1.0",
+      "aliases": [
+        "YE",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "4 señales de TV y 9 emisoras de Yemen.",
+      "catalogSha256": "fef38290c44ced2fa08fffe25942333c044b72e89946f5f822c28101a8e2b9a7"
+    },
+    {
+      "id": "cuytv-plugin-mundo-dj",
+      "kind": "worldBroadcast",
+      "name": "Yibuti",
+      "version": "0.1.0",
+      "aliases": [
+        "DJ",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 1 emisoras de Yibuti.",
+      "catalogSha256": "76b4f03b633b9482863bc40d78e3b5e97aa56759a1012ac066ebe857cbe309c1"
+    },
+    {
+      "id": "cuytv-plugin-mundo-zm",
+      "kind": "worldBroadcast",
+      "name": "Zambia",
+      "version": "0.1.0",
+      "aliases": [
+        "ZM",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "0 señales de TV y 69 emisoras de Zambia.",
+      "catalogSha256": "b3f51e66c96f446b19a4b863979b8dee0d2e007128b7165b498076d2cf8ea2ac"
+    },
+    {
+      "id": "cuytv-plugin-mundo-zw",
+      "kind": "worldBroadcast",
+      "name": "Zimbabue",
+      "version": "0.1.0",
+      "aliases": [
+        "ZW",
+        "TV",
+        "Radio",
+        "Internacional"
+      ],
+      "description": "1 señales de TV y 27 emisoras de Zimbabue.",
+      "catalogSha256": "660bbb8f8af320286ea749b00b6871ec06e1cb68974bd322f34d0fc834c854b5"
+    }
+  ]
+}
